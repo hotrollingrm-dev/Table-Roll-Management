@@ -19,7 +19,7 @@ function pEntry(){
     <span class="qpick" role="radiogroup" aria-label="ระดับ ${esc(r.id)}">${[1,2,3,4,5].map(k=>`<button type="button" data-ql="${k}" aria-checked="${cur===k}" style="--c:var(--l${k})">${k}</button>`).join('')}</span>
     <input class="qnote" data-qn="${esc(r.id)}" value="${esc(E.notes[r.id]||'')}" placeholder="${i===E.row?'หมายเหตุ':''}" aria-label="หมายเหตุ ${esc(r.id)}">
   </div>`;}).join('');
-  return X.pageShell(['ลงผลตรวจรายโซน','Quick entry'],'กดเลข 1–5 แล้วระบบเลื่อนไปลูกถัดไปเอง · ↑ ↓ เลื่อนแถว · 0 หรือ Backspace ล้าง · Ctrl+Enter บันทึก',
+  return X.pageShell(['ลงผลตรวจรายโซน','Quick entry'],['<kbd>1</kbd>–<kbd>5</kbd> ใส่ระดับแล้วไปลูกถัดไป','<kbd>↑</kbd> <kbd>↓</kbd> เลื่อนแถว','<kbd>0</kbd> ล้าง','<kbd>Ctrl</kbd>+<kbd>Enter</kbd> บันทึก'].map(x=>`<span class="nw">${x}</span>`).join('<span class="hsep"> · </span>'),
   `<div class="qbar glass"><div class="qzones" role="tablist" aria-label="โซน">${zoneTabs}</div>
      <div class="qmeta"><label class="qfield"><span>วันที่ตรวจ</span><input type="date" id="qdate" value="${E.date}" max="${ST.today()}"></label>
      <div class="qfield"><span>ผู้บันทึก</span>${opC?`<b>${esc(who(opC))}</b>`:'<button class="btn sm tonal" id="qop">ใส่รหัสพนักงาน</button>'}</div></div></div>
@@ -142,7 +142,7 @@ function reportHtml(R){
       <div class="rplogo">${logo?`<img src="${logo}" alt="UACJ">`:`<span class="rpco">UACJ</span>`}<span class="rpcotext"><b>${esc(COMPANY)}</b><span>Hot Rolling Mill · Roughing Mill Table Rolls</span></span></div>
       <dl class="rpdoc"><div><dt>เลขที่เอกสาร</dt><dd>${esc(docNo)}</dd></div><div><dt>วันที่ออก</dt><dd>${esc(get('สร้างเมื่อ'))}</dd></div><div><dt>อ้างอิงเกณฑ์</dt><dd>${esc(get('เกณฑ์'))}</dd></div></dl>
     </header>
-    <div class="rptitle"><div><span class="rpkind">${esc(R.kindLabel||'รายงาน')}</span><h2>${esc(R.title)}</h2></div>${R.roll?`<div class="rpfig">${rollSvg(R.roll.z)}</div>`:''}</div>
+    <div class="rptitle"><div><span class="rpkind">${(()=>{const k=String(R.kindLabel||'รายงาน'),i=k.lastIndexOf(' · ');return i<0?esc(k):esc(k.slice(0,i))+' · <span class="en">'+esc(k.slice(i+3))+'</span>';})()}</span><h2>${esc(R.title)}</h2></div>${R.roll?`<div class="rpfig">${rollSvg(R.roll.z)}</div>`:''}</div>
     ${metaMain.length?`<dl class="rpspec">${metaMain.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
     ${R.kpis?`<div class="rpkpi">${R.kpis.map(([k,v,u])=>`<div><span>${esc(k)}</span><b>${esc(v)}</b><small>${esc(u||'')}</small></div>`).join('')}</div>`:''}
     ${R.sections.map((s,si)=>`<section class="rps"><h3><span class="rpn">${String(si+1).padStart(2,'0')}</span>${esc(s.title)}<span class="rpc">${s.rows.length} รายการ</span></h3>${s.rows.length?`<div class="tblwrap"><table class="rpt"><thead><tr>${s.columns.map((c,i)=>`<th class="${(s.num||[]).includes(i)?'n':''}">${esc(c)}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r,ri)=>`<tr class="${s.total&&ri===s.rows.length-1?'tot':''}">${r.map((v,i)=>{const num=(s.num||[]).includes(i),z=num&&(v===0||v==='0');return `<td class="${num?'n':''}${z?' z':''}">${z?'–':cell(v)}</td>`;}).join('')}</tr>`).join('')}</tbody></table></div>`:`<p class="rpe">${esc(s.empty||'ไม่มีข้อมูล')}</p>`}</section>`).join('')}

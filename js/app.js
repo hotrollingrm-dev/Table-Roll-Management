@@ -280,7 +280,7 @@ function renderRolls(){
   const f=ui.f;
   const lvBtns=[1,2,3,4,5].map(k=>`<button class="fbtn lvl" data-flv="${k}" aria-pressed="${f.levels.has(k)}" title="Level ${k} · ${LV[k]}"><span class="sw" style="--c:var(--l${k})"></span>${k}</button>`).join('')+`<button class="fbtn" data-flv="0" aria-pressed="${f.ni}"><span class="sw ni"></span>ยังไม่ตรวจ</button>`;
   const body=!list.length?`<div class="emptyst"><b>ไม่มีลูกที่ตรงกับตัวกรอง</b>ลองล้างตัวกรอง หรือเปลี่ยนเป็นดูทั้งไลน์<button class="btn sm" data-clear>ล้างตัวกรอง</button></div>`:
-    ui.view==='grid'?`<div class="rgrid">${slice.map(r=>{const v=ST.roll(r.id);return `<button class="rchip" data-id="${esc(r.id)}" aria-current="${ui.sel===r}">${sevBadge(v.level)}<span><span class="id">${esc(r.id.replace('#',''))}</span><span class="z">${esc(v.code)}${v.plan?' · แผน':''}</span></span></button>`;}).join('')}</div>`:
+    ui.view==='grid'?`<div class="rgrid">${slice.map(r=>{const v=ST.roll(r.id);return `<button class="rchip" data-id="${esc(r.id)}" aria-current="${ui.sel===r}">${sevBadge(v.level)}<span><span class="id">${esc(r.id.replace('#',''))}</span><span class="z">${esc(v.code)}${v.plan?'<i class="pdot" title="อยู่ในแผนเปลี่ยน"></i>':''}</span></span></button>`;}).join('')}</div>`:
     `<div class="rlist">${slice.map(r=>{const v=ST.roll(r.id);const note=v.openDmg[0]?v.openDmg[0].type:(v.lastInsp?'ตรวจล่าสุด '+fmtDate(v.lastInsp.date):'ยังไม่มีบันทึกตรวจ');return `<button class="rrow" data-id="${esc(r.id)}" aria-current="${ui.sel===r}">${sevBadge(v.level)}<span class="id">${esc(r.id)}</span><span class="meta"><span class="mono">${esc(v.code)}</span> · ${esc(note)}</span>${v.plan?`<span class="tagp">แผน ${fmtPlan(v.plan)}</span>`:'<span></span>'}<span class="age">${v.age!=null?v.age+' วัน':'—'}</span></button>`;}).join('')}</div>`;
   $('#sheetContent').innerHTML=`<div class="tabpane">
    <div class="selbar">
@@ -579,20 +579,26 @@ function pInventory(){
 }
 pInventory.wire=el=>$$('[data-inv]',el).forEach(i=>i.onchange=()=>{ST.setInventory(i.dataset.inv,{[i.dataset.k]:Math.max(0,+i.value||0)});toast('บันทึกจำนวนในคลัง Zone '+i.dataset.inv+' แล้ว');});
 
+const CLOUD=()=>!!(window.TRM_CLOUD&&TRM_CLOUD.status.mode==='cloud');
 function pConfig(){
   const D=ST.data;
   return pageShell(['ตั้งค่า','Settings'],'แหล่งข้อมูลและการจัดการข้อมูลของแอป',
   `<div class="cols"><div class="card"><h2>แหล่งข้อมูล</h2>
-    <dl class="spec" style="grid-template-columns:auto 1fr"><dt>ที่เก็บข้อมูล</dt><dd style="font-family:var(--font)">เบราว์เซอร์เครื่องนี้ (ชั่วคราว)</dd><dt>Supabase</dt><dd style="font-family:var(--font)">ยังไม่เชื่อมต่อ</dd><dt>ข้อมูลตัวอย่าง</dt><dd style="font-family:var(--font)">${D.demo?'ใช้อยู่':'ไม่ได้ใช้'}</dd>
+    <dl class="spec" style="grid-template-columns:auto 1fr"><dt>ที่เก็บข้อมูล</dt><dd style="font-family:var(--font)">${CLOUD()?'Supabase (ใช้ร่วมทุกเครื่อง)':'เบราว์เซอร์เครื่องนี้'}</dd><dt>สถานะ</dt><dd style="font-family:var(--font)">${CLOUD()?({synced:'ซิงก์แล้ว',saving:'กำลังบันทึก',error:'ซิงก์ไม่ได้'}[window.TRM_CLOUD.status.state]||'—'):'ออฟไลน์'}</dd>${D.demo?'<dt>ข้อมูลตัวอย่าง</dt><dd style="font-family:var(--font)">ใช้อยู่</dd>':''}
     <dt>บันทึกตรวจ</dt><dd>${D.inspections.length}</dd><dt>รายงานเสียหาย</dt><dd>${D.damages.length}</dd><dt>การเปลี่ยนลูก</dt><dd>${D.replacements.length}</dd><dt>แผนเปลี่ยน</dt><dd>${Object.keys(D.plans).length}</dd></dl>
-    <p class="sevname" style="margin:12px 0 0">ตอนนี้ข้อมูลอยู่ในเบราว์เซอร์เครื่องนี้เท่านั้น เครื่องอื่นจะไม่เห็น เมื่อเชื่อม Supabase แล้วข้อมูลจะใช้ร่วมกันทุกเครื่อง</p></div>
+    <p class="sevname" style="margin:12px 0 0;white-space:normal">${CLOUD()?'ทุกเครื่องที่เข้าสู่ระบบเห็นข้อมูลชุดเดียวกัน ถ้าอินเทอร์เน็ตหลุด บันทึกจะเก็บในเครื่องและส่งขึ้นเองเมื่อกลับมาออนไลน์':'ข้อมูลอยู่ในเบราว์เซอร์เครื่องนี้เท่านั้น เข้าสู่ระบบเพื่อใช้ข้อมูลร่วมกันทุกเครื่อง'}</p></div>
    <div class="card"><h2>จัดการข้อมูล</h2><div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
-    <button class="btn tonal" id="cfgPlan">โหลดแผน 2570 + ผล Crack 2026 ใหม่</button>
-    <button class="btn" id="cfgDemo">โหลดข้อมูลตัวอย่าง (สุ่ม)</button>
-    <div id="clrBox"><button class="btn danger" id="cfgClear">ล้างข้อมูลทั้งหมด</button></div>
+    ${CLOUD()&&!window.TRM_CLOUD.isAdmin?'':`${CLOUD()?'<div class="warn" style="white-space:normal">ปุ่มด้านล่างมีผลกับข้อมูลของ<b>ทุกเครื่อง</b> ใช้เมื่อต้องการเริ่มข้อมูลใหม่เท่านั้น</div>':''}
+    <div id="planBox"><button class="btn tonal" id="cfgPlan">โหลดแผน 2570 + ผล Crack 2026 ใหม่</button></div>
+    ${CLOUD()?'':'<button class="btn" id="cfgDemo">โหลดข้อมูลตัวอย่าง (สุ่ม)</button>'}
+    <div id="clrBox"><button class="btn danger" id="cfgClear">ล้างข้อมูลทั้งหมด</button></div>`}
     <button class="btn" id="cfgCopy">คัดลอกข้อมูลเป็น JSON (สำรอง)</button>
     <textarea id="cfgJson" class="inpnum" style="width:100%;height:120px;text-align:left;font-size:11px;padding:8px" hidden readonly></textarea>
    </div></div></div>
+   <section class="card"><h2><span class="bi row"><span class="th">ภาษา</span><span class="en">Language</span></span></h2>
+    <div class="langpick" role="group" aria-label="ภาษาที่สอง">${[['en','ไทย + English','บรรทัดรองเป็นภาษาอังกฤษ'],['ja','ไทย + 日本語','บรรทัดรองเป็นภาษาญี่ปุ่น']].map(([k,t,d])=>`<button data-lang2="${k}" aria-pressed="${(window.TRM_I18N?TRM_I18N.lang:'en')===k}"><b${k==='ja'?' lang="ja"':''}>${t}</b><span>${d}</span></button>`).join('')}</div>
+    <p class="sevname" style="margin:12px 0 0;white-space:normal">ภาษาไทยเป็นภาษาหลักเสมอ เลือกภาษารองที่แสดงใต้ชื่อเมนู ปุ่ม และหัวข้อ · ตั้งค่าแยกแต่ละเครื่อง</p>
+   </section>
    <section class="card"><h2><span class="bi row"><span class="th">ติดตั้งเป็นแอป</span><span class="en">ไอคอนบนหน้าจอ · เปิดเต็มจอ · ใช้ได้แม้สัญญาณไม่ดี</span></span>${isStandalone()?'<span class="status st-ok">ติดตั้งแล้ว</span>':''}</h2>
     ${installEvt&&!isStandalone()?'<button class="btn pri" id="installBtn" style="margin-bottom:12px">ติดตั้งแอปบนเครื่องนี้</button>':''}
     <div class="install">
@@ -630,6 +636,7 @@ function pConfig(){
    <div class="card"><h2>ตำแหน่งลูกกลิ้ง</h2><p class="sevname" style="margin:0">ตำแหน่ง ${ROLLS.length} ลูกมาจากแบบ GA (${ZONES.map(z=>z.id+' '+z.count).join(' · ')}) อยู่ในไฟล์ <span class="mono">js/layout-data.js</span> และไม่เปลี่ยนตามข้อมูลการตรวจ</p></div>`);
 }
 pConfig.wire=el=>{
+  $$('[data-lang2]',el).forEach(b=>b.onclick=()=>{window.TRM_I18N&&TRM_I18N.set(b.dataset.lang2);$$('[data-lang2]',el).forEach(x=>x.setAttribute('aria-pressed',x===b));});
   const ib=$('#installBtn',el); if(ib) ib.onclick=async()=>{const e=installEvt;if(!e)return;e.prompt();try{await e.userChoice;}catch(_){}installEvt=null;renderPage('config');};
   const CL=window.TRM_CLOUD, ul=$('#userList',el);
   if(ul&&CL&&CL.isAdmin){
@@ -654,9 +661,10 @@ pConfig.wire=el=>{
     if(!people.length){er.hidden=false;er.textContent='ไม่พบรายชื่อ ตรวจว่ามีรหัสพนักงานเป็นตัวเลขอยู่หน้าชื่อ';return;}
     SF.addMany(people,$('#staffTeam',el).value);toast('เพิ่มรายชื่อ '+people.length+' คนแล้ว',bad.length?'ข้ามบรรทัด '+bad.join(', '):'','ok');};
   $$('[data-delstaff]',el).forEach(b=>b.onclick=()=>{const c=b.dataset.delstaff;if(b.dataset.sure){SF.remove(c);toast('ลบ '+c+' แล้ว');}else{b.dataset.sure='1';b.textContent='ยืนยันลบ';b.classList.add('danger');}});
-  $('#cfgDemo',el).onclick=()=>{ST.loadDemo();toast('โหลดข้อมูลตัวอย่างแล้ว');};
-  $('#cfgPlan',el).onclick=()=>{ST.loadPlan2570();toast('โหลดแผน 2570 แล้ว','26 ลูก · 13 คู่','plan');};
-  $('#cfgClear',el).onclick=()=>{$('#clrBox',el).innerHTML='<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span>ลบบันทึกทั้งหมดในเครื่องนี้? กู้คืนไม่ได้</span><button class="btn danger" id="cfgYes">ลบทั้งหมด</button><button class="btn" id="cfgNo">ยกเลิก</button></div>';
+  const dm=$('#cfgDemo',el); if(dm) dm.onclick=()=>{ST.loadDemo();toast('โหลดข้อมูลตัวอย่างแล้ว');};
+  const pl=$('#cfgPlan',el); if(pl) pl.onclick=()=>{$('#planBox',el).innerHTML=`<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span style="white-space:normal">แทนที่ข้อมูลทั้งหมด${CLOUD()?'ของทุกเครื่อง':''}ด้วยแผน 2570? บันทึกที่ลงไว้จะหาย</span><button class="btn danger" id="planYes">โหลดแผนใหม่</button><button class="btn" id="planNo">ยกเลิก</button></div>`;
+    $('#planYes',el).onclick=()=>{ST.loadPlan2570();toast('โหลดแผน 2570 แล้ว','26 ลูก · 13 คู่','plan');};$('#planNo',el).onclick=()=>renderPage('config');};
+  const cc=$('#cfgClear',el); if(cc) cc.onclick=()=>{$('#clrBox',el).innerHTML=`<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span style="white-space:normal">ลบบันทึกทั้งหมด${CLOUD()?'ของทุกเครื่อง':'ในเครื่องนี้'}? กู้คืนไม่ได้</span><button class="btn danger" id="cfgYes">ลบทั้งหมด</button><button class="btn" id="cfgNo">ยกเลิก</button></div>`;
     $('#cfgYes',el).onclick=()=>{ST.clearAll();toast('ล้างข้อมูลแล้ว · ทุกลูกกลับเป็น “ยังไม่ตรวจ”');};$('#cfgNo',el).onclick=()=>renderPage('config');};
   $('#cfgCopy',el).onclick=()=>{const j=ST.exportJSON(),t=$('#cfgJson',el);navigator.clipboard&&navigator.clipboard.writeText(j).then(()=>toast('คัดลอก JSON แล้ว'),()=>{t.hidden=false;t.value=j;t.select();});if(!navigator.clipboard){t.hidden=false;t.value=j;t.select();}};
 };

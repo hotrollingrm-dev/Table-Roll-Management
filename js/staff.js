@@ -49,6 +49,6 @@ window.TRM_STAFF=(function(){
     get operator(){return op();},
     setOperator(code){try{if(code)localStorage.setItem(OPKEY,JSON.stringify({code:String(code),at:Date.now()}));else localStorage.removeItem(OPKEY);}catch(e){} listeners.forEach(f=>{try{f();}catch(e){}});},
     /* a code is accepted when it is on the list, or when no list has been entered yet */
-    valid(code){code=String(code||'').trim();return /^\d{4,8}$/.test(code)&&(!S.people.length||S.people.some(p=>p.code===code));}
+    valid(code){code=String(code||'').trim();const CL=window.TRM_CLOUD;if(CL&&CL.me&&CL.status.mode==='cloud'&&code===CL.me.employee_code)return true;return /^[A-Za-z0-9_-]{2,20}$/.test(code)&&(!S.people.length||S.people.some(p=>p.code===code));}
   };
 })();
