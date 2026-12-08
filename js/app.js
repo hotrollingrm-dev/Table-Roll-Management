@@ -57,7 +57,8 @@ const anyFilter=()=>ui.f.levels.size||ui.f.ni||ui.f.dmg||ui.f.plan||ui.sizeF.siz
 let toastT; function toast(msg,detail='',kind='ok'){const t=$('#toast');t.innerHTML=tile(kind,48)+`<div><div class="tt">${esc(msg)}</div>${detail?`<div class="td">${esc(detail)}</div>`:''}</div>`;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),3800);}
 
 /* ---------------- routing ---------------- */
-const PAGES=['dashboard','layout','inspection','damage','planning','history','analytics','inventory','config'];
+const PAGES=['dashboard','layout','entry','inspection','damage','planning','history','report','analytics','inventory','config'];
+const EXTRA={};
 const rendered={};
 function route(){
   const h=(location.hash||'').replace('#','');
@@ -339,12 +340,13 @@ function renderDetail(){
      ${verdict}
      <div class="facts">
        <div><span>Physical Roll ID</span><b class="m">${esc(v.phys||'ยังไม่ระบุ')}</b></div>
-       <div><span>วันที่ติดตั้ง</span><b>${fmtDate(v.install)}</b></div>
-       <div><span>อายุใช้งาน</span><b class="m">${v.age!=null?v.age+'<small>วัน</small>':'—'}</b></div>
+       <div><span>Maker</span><b>${esc(v.maker||'ไม่ระบุ')}</b></div>
+       <div><span>ติดตั้ง · อายุ</span><b class="m">${v.install?fmtDate(v.install)+' · ':''}${v.age!=null?v.age+'<small>วัน</small>':'—'}</b></div>
        <div><span>ระดับล่าสุด</span><b>${v.level?'L'+v.level+' · '+LV[v.level]:'ยังไม่ตรวจ'}</b></div>
        <div><span>ตรวจล่าสุด</span><b>${v.lastInsp?fmtDate(v.lastInsp.date):'—'}</b></div>
        <div><span>แผนเปลี่ยน</span><b>${planTxt}</b></div>
      </div>
+     <button class="linkbtn" data-act="info" style="align-self:flex-start;margin-top:-6px">แก้ไขข้อมูลลูก (Physical ID · Maker · วันที่ติดตั้ง)</button>
      <div class="acts" role="group" aria-label="Quick actions">
        <button data-act="insp" aria-pressed="${ui.action==='insp'}">${tile('insp',40)}${bi('บันทึกผลตรวจ','Record Inspection')}</button>
        <button data-act="dmg" aria-pressed="${ui.action==='dmg'}">${tile('dmg',40)}${bi('แจ้งเสียหาย','Report Damage')}</button>
@@ -391,7 +393,8 @@ function renderActionForm(){
   const today=ST.today();
   if(a==='insp') box.innerHTML=`<form class="form" id="f">${head('บันทึกผลตรวจรอยแตกผิว')}<div class="field"><label>ระดับตามสภาพผิว</label>${lvPicker(null)}</div><div class="frow"><div class="field"><label for="fd">วันที่ตรวจ</label><input id="fd" type="date" value="${today}" max="${today}"></div>${byField()}</div><div class="field"><label for="fn">หมายเหตุ</label><textarea id="fn" placeholder="ตำแหน่งรอยจากปลาย roll, ด้าน DS/WS, จำนวนเส้น"></textarea></div><span class="err" id="fe" hidden>เลือกระดับ severity ก่อนบันทึก</span><div class="fbtns"><button type="button" class="btn" data-cancel>ยกเลิก</button><button class="btn pri">บันทึกผลตรวจ</button></div></form>`;
   if(a==='dmg') box.innerHTML=`<form class="form" id="f">${head('แจ้งความเสียหาย')}<div class="field"><label for="ft">ประเภทความเสียหาย</label><select id="ft">${['รอยแตกเป็นร่างแห (Crack network)','ผิวหลุดลอก / เป็นหลุม (Spalling)','รอยแตกแนวขวางเป็นตาราง','รอยเส้นรอบวง','ทำให้เกิดรอยบนผิวงาน','Bearing noise','Bent shaft','Motor / gearbox','อื่นๆ'].map(t=>`<option>${t}</option>`).join('')}</select></div><div class="field"><label>ระดับความรุนแรง</label>${lvPicker(null)}</div><div class="frow"><div class="field"><label for="fd">วันที่พบ</label><input id="fd" type="date" value="${today}" max="${today}"></div><div class="field"><label for="fn">รายละเอียด</label><input id="fn" placeholder="ตำแหน่ง / ขนาดความเสียหาย"></div></div>${byField(true)}<span class="err" id="fe" hidden>เลือกระดับความรุนแรงก่อนส่ง</span><div class="fbtns"><button type="button" class="btn" data-cancel>ยกเลิก</button><button class="btn pri">ส่งรายงาน</button></div></form>`;
-  if(a==='rep') box.innerHTML=`<form class="form" id="f">${head('เปลี่ยนลูกกลิ้ง')}<div class="frow"><div class="field"><label>Physical ID เดิม</label><input value="${esc(v.phys||'ยังไม่ระบุ')}" disabled></div><div class="field"><label for="fp">Physical ID ใหม่</label><input id="fp" placeholder="เช่น TR-${r.z.id}-2045" required></div></div><div class="frow"><div class="field"><label for="fd">วันที่เปลี่ยน</label><input id="fd" type="date" value="${today}" max="${today}"></div><div class="field"><label for="fr">เหตุผล</label><select id="fr"><option>ตามแผน</option><option>เสียหาย</option><option>สึกเกินพิกัด</option><option>อื่นๆ</option></select></div></div><div class="note" style="font-size:12.5px;color:var(--fg2)">หลังเปลี่ยน ระบบจะนับอายุใหม่จากวันที่เปลี่ยน ปิดรายงานความเสียหายที่ค้างอยู่ และเอาลูกนี้ออกจากแผน Severity จะกลับเป็น “ยังไม่ตรวจ” จนกว่าจะบันทึกผลตรวจครั้งแรก</div>${byField(true)}<span class="err" id="fe" hidden>ใส่ Physical ID ของลูกใหม่</span><div class="fbtns"><button type="button" class="btn" data-cancel>ยกเลิก</button><button class="btn pri">ยืนยันการเปลี่ยน</button></div></form>`;
+  if(a==='rep') box.innerHTML=`<form class="form" id="f">${head('เปลี่ยนลูกกลิ้ง')}<div class="frow"><div class="field"><label>Physical ID เดิม</label><input value="${esc(v.phys||'ยังไม่ระบุ')}" disabled></div><div class="field"><label for="fp">Physical ID ใหม่</label><input id="fp" placeholder="เช่น TR-${r.z.id}-2045" required></div></div><div class="frow"><div class="field"><label>Maker เดิม</label><input value="${esc(v.maker||'ไม่ระบุ')}" disabled></div><div class="field"><label for="fmk">Maker ใหม่</label><input id="fmk" list="makerList" placeholder="เช่น Original"></div></div><div class="frow"><div class="field"><label for="fd">วันที่เปลี่ยน</label><input id="fd" type="date" value="${today}" max="${today}"></div><div class="field"><label for="fr">เหตุผล</label><select id="fr"><option>ตามแผน</option><option>เสียหาย</option><option>สึกเกินพิกัด</option><option>อื่นๆ</option></select></div></div><div class="note" style="font-size:12.5px;color:var(--fg2)">หลังเปลี่ยน ระบบจะนับอายุใหม่จากวันที่เปลี่ยน ปิดรายงานความเสียหายที่ค้างอยู่ และเอาลูกนี้ออกจากแผน Severity จะกลับเป็น “ยังไม่ตรวจ” จนกว่าจะบันทึกผลตรวจครั้งแรก</div>${byField(true)}<span class="err" id="fe" hidden>ใส่ Physical ID ของลูกใหม่</span><div class="fbtns"><button type="button" class="btn" data-cancel>ยกเลิก</button><button class="btn pri">ยืนยันการเปลี่ยน</button></div></form>`;
+  if(a==='info') box.innerHTML=`<form class="form" id="f">${head('แก้ไขข้อมูลลูก')}<div class="frow"><div class="field"><label for="fip">Physical ID</label><input id="fip" value="${esc(v.phys||'')}" placeholder="เช่น TR-${r.z.id}-2045"></div><div class="field"><label for="fim">Maker</label><input id="fim" list="makerList" value="${esc(v.maker||'')}" placeholder="เช่น Original"></div></div><div class="frow"><div class="field"><label for="fii">วันที่ติดตั้ง</label><input id="fii" type="date" value="${v.install||''}" max="${today}"></div><div class="field"><label>&nbsp;</label><span class="sevname" style="white-space:normal">ใช้แก้ข้อมูลลูกที่ติดตั้งอยู่ ถ้าเปลี่ยนลูกใหม่ให้ใช้ “เปลี่ยนลูก” เพื่อเก็บประวัติ</span></div></div><div class="fbtns"><button type="button" class="btn" data-cancel>ยกเลิก</button><button class="btn pri">บันทึกข้อมูลลูก</button></div></form>`;
   if(a==='plan') box.innerHTML=`<form class="form" id="f">${head(v.plan?'แก้ไขแผนเปลี่ยน':'เพิ่มเข้าแผนเปลี่ยน')}<div class="frow"><div class="field"><label for="fd">กำหนดเปลี่ยน</label><input id="fd" type="date" value="${v.plan?v.plan.date:today}" min="${today}"></div><div class="field"><label for="fs">สถานะ</label><select id="fs"><option value="planned" ${v.plan&&v.plan.status==='planned'?'selected':''}>วางแผนแล้ว</option><option value="approved" ${v.plan&&v.plan.status==='approved'?'selected':''}>อนุมัติแล้ว</option></select></div></div><div class="frow"><div class="field"><label for="fpr">ความสำคัญ</label><select id="fpr">${['สูง','ปกติ','ต่ำ'].map(p=>`<option ${v.plan&&v.plan.priority===p?'selected':''}>${p}</option>`).join('')}</select></div><div class="field"><label for="fn">หมายเหตุ</label><input id="fn" value="${esc(v.plan?v.plan.note:'')}" placeholder="เช่น รอ shutdown สัปดาห์หน้า"></div></div>${byField(true)}<div class="fbtns">${v.plan?'<button type="button" class="btn danger" data-unplan>เอาออกจากแผน</button><span style="flex:1"></span>':''}<button type="button" class="btn" data-cancel>ยกเลิก</button><button class="btn pri">${v.plan?'บันทึกแผน':'เพิ่มเข้าแผน'}</button></div></form>`;
   let lvl=null;
   wireBy(box);
@@ -399,10 +402,11 @@ function renderActionForm(){
   $$('[data-cancel]',box).forEach(b=>b.onclick=()=>{ui.action=null;renderDetail();});
   const un=$('[data-unplan]',box); if(un) un.onclick=()=>{ST.setPlan(r.id,null);ui.action=null;toast('เอา '+r.id+' ออกจากแผนแล้ว');};
   $('#f').onsubmit=e=>{e.preventDefault();const val=id=>{const x=$('#'+id,box);return x?x.value.trim():'';};
+    if(a==='info'){ST.setRollInfo(r.id,{phys:val('fip'),maker:val('fim'),install:val('fii')||ST.roll(r.id).install||'',makerSrc:''});ui.action=null;toast('บันทึกข้อมูลลูก '+r.id+' แล้ว',[val('fip'),val('fim')].filter(Boolean).join(' · '),'ok');return;}
     const by=SF.operator||val('fby'); if(!SF.valid(by)){const fb=$('#fby',box);const er=$('#fbyErr',box);if(er)er.hidden=false;if(fb)fb.focus();return;} if(!SF.operator) SF.setOperator(by);
     if(a==='insp'){if(!lvl){$('#fe').hidden=false;return;}ST.addInspection(r.id,{date:val('fd'),level:lvl,by,note:val('fn')});ui.action=null;{const c=CRIT.levels[lvl];toast('บันทึกผลตรวจ '+r.id+' แล้ว · L'+lvl+' '+c.verdict, c.deadline+(lvl<=3&&!ST.roll(r.id).plan?' · ยังไม่มีในแผน':''),lvl===1?'dmg':'insp');}}
     if(a==='dmg'){if(!lvl){$('#fe').hidden=false;return;}ST.addDamage(r.id,{date:val('fd'),type:val('ft'),level:lvl,note:val('fn'),by});ui.action=null;toast('ส่งรายงานความเสียหาย '+r.id+' แล้ว','Damage reported · Level '+lvl,'dmg');}
-    if(a==='rep'){const p=val('fp');if(!p){$('#fe').hidden=false;$('#fp').focus();return;}ST.replace(r.id,{date:val('fd'),newPhys:p,reason:val('fr'),by});ui.action=null;toast('เปลี่ยนลูก '+r.id+' แล้ว','New roll '+p,'rep');}
+    if(a==='rep'){const p=val('fp');if(!p){$('#fe').hidden=false;$('#fp').focus();return;}ST.replace(r.id,{date:val('fd'),newPhys:p,reason:val('fr'),by,maker:val('fmk')});ui.action=null;toast('เปลี่ยนลูก '+r.id+' แล้ว','New roll '+p,'rep');}
     if(a==='plan'){ST.setPlan(r.id,Object.assign({},ST.data.plans[r.id]||{},{date:val('fd'),status:val('fs'),priority:val('fpr'),note:val('fn'),by,src:''}));ui.action=null;toast('บันทึกแผนเปลี่ยน '+r.id+' แล้ว','Added to replacement plan','plan');}
   };
   const first=$('.lvpick button,#fp,#fd',box); first&&first.focus({preventScroll:true});
@@ -425,7 +429,8 @@ const histFilter={q:'',type:'all'};
 
 function renderPage(p){
   const el=$(`.page[data-page="${p}"]`); if(!el) return;
-  const fn={dashboard:pDashboard,inspection:pInspection,damage:pDamage,planning:pPlanning,history:pHistory,analytics:pAnalytics,inventory:pInventory,config:pConfig}[p];
+  const fn=({dashboard:pDashboard,inspection:pInspection,damage:pDamage,planning:pPlanning,history:pHistory,analytics:pAnalytics,inventory:pInventory,config:pConfig})[p]||EXTRA[p];
+  if(!fn) return;
   el.innerHTML=fn(); bindOpen(el); fn.wire&&fn.wire(el); rendered[p]=1;
 }
 
@@ -645,4 +650,6 @@ document.addEventListener('pointerdown',e=>{const p=$('#opPop');if(!p.hidden&&!e
 SF.on(()=>{renderOp();if(ui.page==='layout'&&ui.tab==='detail')renderActionForm();else if(ui.page!=='layout')renderPage(ui.page);});
 renderOp();
 window.__trm={ui,selectRoll,ROLLS};
+window.__trmx={$,$$,esc,ST,SF,CRIT,ZONES,ROLLS,LV,LVTH,sevBadge,fmtDate,fmtPlan,fmtMonth,TH_M,who,toast,sizeOf,rollSvg,tile,pageShell,normId,ui,renderPage,
+  registerPage(name,fn){EXTRA[name]=fn;if(ui.page===name)renderPage(name);}};
 })();

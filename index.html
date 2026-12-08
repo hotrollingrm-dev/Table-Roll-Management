@@ -590,6 +590,83 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
 .rsvg .dt{fill:var(--fg-2);font-family:var(--mono);font-size:9.5px;font-weight:600}
 .rsvg .tb{fill:var(--glass-strong)}
 .rsvg .sh{fill:var(--fg);opacity:.06}
+/* ---------- quick entry ---------- */
+.qbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:8px 12px;border-radius:var(--r-l);position:sticky;top:0;z-index:4}
+.qzones{display:flex;gap:6px;flex-wrap:wrap}
+.qzone{display:flex;align-items:center;gap:8px;height:48px;padding:0 12px 0 6px;border:2px solid transparent;border-radius:999px;background:var(--surface-2);white-space:nowrap}
+.qzone[aria-pressed="true"]{border-color:var(--primary);background:var(--primary-soft)}
+.qzn{font-family:var(--mono);font-size:13px;color:var(--fg-2)}
+.qzn b{color:var(--fg)}
+.qmeta{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-left:auto}
+.qfield{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--fg-2);white-space:nowrap}
+.qfield input{height:44px;border-radius:12px;border:2px solid var(--line);background:var(--surface);padding:0 10px;font-family:var(--mono);font-size:15px;color:var(--fg)}
+.qfield b{color:var(--fg)}
+.qcard{padding:8px 12px 12px}
+.qhead,.qrow{display:grid;grid-template-columns:40px minmax(120px,1fr) minmax(120px,1fr) 296px minmax(140px,1.4fr);gap:12px;align-items:center}
+.qhead{padding:8px 12px;font-size:13px;font-weight:600;color:var(--fg-2);position:sticky;top:72px;background:var(--card);z-index:2;border-radius:12px}
+.qhead i{font-style:normal;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:6px;background:var(--c);color:#fff;font-size:11px;margin-left:4px;font-family:var(--mono)}
+.qlist{display:flex;flex-direction:column;gap:4px}
+.qrow{min-height:60px;padding:4px 12px;border-radius:var(--r-s);background:var(--surface-2);outline:none;border:2px solid transparent;transition:background .15s,border-color .15s}
+.qrow.focus{border-color:var(--primary);background:var(--surface)}
+.qrow.set{background:color-mix(in srgb,var(--run) 6%,var(--surface-2))}
+.qno{color:var(--fg-3);font-size:13px}
+.qid{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.qid b{font-size:16px}
+.qlast{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.qpick{display:grid;grid-template-columns:repeat(5,52px);gap:8px}
+.qpick button{height:48px;border-radius:12px;border:2px solid var(--line);background:var(--surface);font-family:var(--mono);font-size:18px;font-weight:700;color:var(--c);transition:background .12s,border-color .12s,transform .08s}
+.qpick button:active{transform:scale(.94)}
+.qpick button[aria-checked="true"]{background:var(--c);border-color:var(--c);color:#fff}
+.qpick button[aria-checked="true"][style*="--l3"]{color:#2A2000}
+.qnote{height:44px;border-radius:12px;border:2px solid transparent;background:transparent;padding:0 10px;min-width:0;color:var(--fg)}
+.qnote:hover,.qnote:focus{border-color:var(--line);background:var(--surface);outline:none}
+.qfoot{position:sticky;bottom:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 12px 10px 20px;border-radius:999px;z-index:4}
+.qfoot .sp{flex:1}
+.qsum{font-size:15px;white-space:nowrap}
+@media (max-width:1100px){.qhead,.qrow{grid-template-columns:32px minmax(96px,1fr) 296px}.qhead>:nth-child(3),.qhead>:nth-child(5),.qlast,.qnote{display:none}}
+@media (max-width:640px){.qpick{grid-template-columns:repeat(5,44px);gap:4px}.qhead,.qrow{grid-template-columns:minmax(70px,1fr) 236px}.qno,.qhead>:first-child{display:none}}
+/* ---------- reports ---------- */
+.rpbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 12px;border-radius:var(--r-l)}
+.seg.big button{height:52px;padding:0 18px}
+.seg.big .th{font-size:15px;font-weight:600}
+.seg.big .en{font-size:11px}
+.rpopt{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rpbar .sp{flex:1}
+.rpbar .btn{height:52px;padding:0 18px 0 10px}
+.rpwrap{overflow-x:auto}
+.rpaper{background:var(--surface);color:var(--fg);border-radius:var(--r-l);box-shadow:var(--shadow);padding:28px 32px;min-width:760px;display:flex;flex-direction:column;gap:20px}
+.rph{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;border-bottom:2px solid var(--fg);padding-bottom:12px}
+.rpk{font-size:12px;color:var(--fg-2)}
+.rph h2{margin:2px 0 0;font-size:22px;font-weight:700}
+.rpmeta{display:grid;grid-template-columns:auto auto;gap:2px 12px;margin:0;font-size:12.5px}
+.rpmeta dt{color:var(--fg-2)}
+.rpmeta dd{margin:0;font-weight:600}
+.rpfig{max-width:420px}
+.rpkpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.rpkpi>div{background:var(--surface);padding:10px 14px;display:flex;flex-direction:column}
+.rpkpi span{font-size:12.5px;color:var(--fg-2)}
+.rpkpi b{font-family:var(--mono);font-size:24px}
+.rpkpi small{font-size:12px;color:var(--fg-3)}
+.rps h3{margin:0 0 8px;font-size:15px;font-weight:700;display:flex;justify-content:space-between}
+.rps h3 span{font-size:12.5px;font-weight:400;color:var(--fg-2)}
+.rpt{width:100%;border-collapse:collapse;font-size:13px}
+.rpt th{text-align:left;font-weight:600;color:var(--fg-2);border-bottom:1.5px solid var(--fg-3);padding:6px 8px;white-space:nowrap}
+.rpt td{border-bottom:1px solid var(--line);padding:6px 8px;white-space:nowrap}
+.rpt .n{text-align:right;font-family:var(--mono)}
+.rpt tr.tot td{font-weight:700;border-top:1.5px solid var(--fg-3)}
+.rpe{margin:0;font-size:13px;color:var(--fg-3)}
+.rpf{font-size:11.5px;color:var(--fg-3);border-top:1px solid var(--line);padding-top:8px}
+#printRoot{display:none}
+@media print{
+  @page{size:A4 landscape;margin:10mm}
+  html,body{height:auto!important;overflow:visible!important;background:#fff!important}
+  body>*:not(#printRoot){display:none!important}
+  #printRoot{display:block!important;color:#121821}
+  #printRoot .rpaper{box-shadow:none;padding:0;min-width:0;background:#fff;color:#121821;--fg:#121821;--fg-2:#4a5564;--fg-3:#7a8594;--line:#d6dce4;--surface:#fff}
+  #printRoot .rps{break-inside:auto}
+  #printRoot .rpt tr{break-inside:avoid}
+  #printRoot .rpt td,#printRoot .rpt th{white-space:normal}
+}
 /* toast & loading */
 .toast{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--toast-bg);color:var(--toast-fg);padding:12px 20px 12px 12px;border-radius:var(--r-l);display:flex;gap:12px;align-items:center;box-shadow:var(--shadow-up);backdrop-filter:blur(16px);transform:translateX(calc(100% + 40px));transition:transform .4s var(--ease);pointer-events:none;max-width:calc(100% - 32px)}
 .toast.on{transform:none}
@@ -598,6 +675,11 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
 .loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--fg-2);z-index:3;transition:opacity .4s;background:var(--bg)}
 .loading.done{opacity:0;pointer-events:none}
 
+@media (max-width:1680px){
+  .navlinks a .en{display:none}
+  .navlinks a{padding:0 11px}
+  .brand .bi{display:none}
+}
 @media (max-width:1024px){
   .navlinks a .en{display:none}
   .navlinks a{padding:0 12px}
@@ -629,10 +711,12 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
   <nav class="navlinks" id="navlinks" aria-label="เมนูหลัก">
     <a href="#dashboard" data-p="dashboard"><span class="bi"><span class="th">ภาพรวม</span><span class="en">Dashboard</span></span></a>
     <a href="#layout" data-p="layout"><span class="bi"><span class="th">ผังลูกกลิ้ง 3D</span><span class="en">3D Layout</span></span></a>
+    <a href="#entry" data-p="entry"><span class="bi"><span class="th">ลงผลตรวจ</span><span class="en">Quick entry</span></span></a>
     <a href="#inspection" data-p="inspection"><span class="bi"><span class="th">ตรวจสอบ</span><span class="en">Inspection</span></span></a>
     <a href="#damage" data-p="damage"><span class="bi"><span class="th">แจ้งเสียหาย</span><span class="en">Damage Report</span></span></a>
     <a href="#planning" data-p="planning"><span class="bi"><span class="th">แผนเปลี่ยนลูก</span><span class="en">Replacement Planning</span></span></a>
     <a href="#history" data-p="history"><span class="bi"><span class="th">ประวัติ</span><span class="en">History</span></span></a>
+    <a href="#report" data-p="report"><span class="bi"><span class="th">รายงาน</span><span class="en">Reports</span></span></a>
     <a href="#analytics" data-p="analytics"><span class="bi"><span class="th">วิเคราะห์</span><span class="en">Analytics</span></span></a>
     <a href="#inventory" data-p="inventory"><span class="bi"><span class="th">คลังอะไหล่</span><span class="en">Inventory</span></span></a>
     <a href="#config" data-p="config"><span class="bi"><span class="th">ตั้งค่า</span><span class="en">Settings</span></span></a>
@@ -689,7 +773,9 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
   </section>
 
   <section class="page solid" data-page="dashboard" aria-label="Dashboard"></section>
+  <section class="page solid" data-page="entry" aria-label="Quick entry"></section>
   <section class="page solid" data-page="inspection" aria-label="Inspection"></section>
+  <section class="page solid" data-page="report" aria-label="Reports"></section>
   <section class="page solid" data-page="damage" aria-label="Damage Report"></section>
   <section class="page solid" data-page="planning" aria-label="Replacement Planning"></section>
   <section class="page solid" data-page="history" aria-label="History"></section>
@@ -711,3 +797,5 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
 <script src="js/staff.js"></script>
 <script src="js/scene.js"></script>
 <script src="js/app.js"></script>
+<script src="js/entry-report.js"></script>
+<datalist id="makerList"><option value="Original"></option></datalist>

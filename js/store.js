@@ -54,6 +54,7 @@ window.TRM_STORE=(function(){
         const id=BYCODE[code.toUpperCase()]; if(!id) return;
         // inspection year only (no day given in the plan) — stored as 'YYYY'
         d.inspections.push({id:uid(),pos:id,date:REF.PLAN.inspectionYear,level:row.levels[i],by:'',note:'ผลตรวจ Crack '+REF.PLAN.inspectionYear+' จากแผน 2570',src:'plan2570'});
+        d.rolls[id]=Object.assign({},d.rolls[id],{maker:REF.PLAN.maker,makerSrc:'แผน 2570'});
         d.plans[id]={status:'planned',month:row.month,date:row.month+'-01',pair:row.pair,hard:row.hard,maker:REF.PLAN.maker,priority:row.levels[i]===2?'สูง':'ปกติ',note:row.hard?'เปลี่ยนยาก ใช้เวลาเกิน 8 ชม.':'',src:'plan2570'};
       });
     });
@@ -69,6 +70,7 @@ window.TRM_STORE=(function(){
   }
   if(!D){D=seedPlan(); save();}
   else if(D.source==='plan2570'&&!D.cleanBaseline){addCleanBaseline(D); save();}
+  if(D&&D.source==='plan2570'&&!D.makerSeeded){Object.entries(D.plans).forEach(([id,p])=>{if(p.src==='plan2570'&&!(D.rolls[id]&&D.rolls[id].maker))D.rolls[id]=Object.assign({},D.rolls[id],{maker:REF.PLAN.maker,makerSrc:'แผน 2570'});});D.makerSeeded=true;save();}
 
   /* ---------- derived index ---------- */
   let IDX={};
@@ -95,7 +97,7 @@ window.TRM_STORE=(function(){
       const c=v.level?REF.CRITERIA.levels[v.level]:null;
       v.due=null; v.dueKnown=true;
       if(c&&c.days!=null){ if(v.levelDate&&v.levelDate.length===10){v.due=new Date(new Date(v.levelDate).getTime()+c.days*DAY).toISOString().slice(0,10);} else v.dueKnown=false; }
-      v.phys=info.phys||null; v.install=info.install||null;
+      v.phys=info.phys||null; v.install=info.install||null; v.maker=info.maker||null; v.makerSrc=info.makerSrc||null;
       v.age=info.install?Math.max(0,Math.round((Date.now()-new Date(info.install).getTime())/DAY)):null;
     });
   }
@@ -109,12 +111,15 @@ window.TRM_STORE=(function(){
     level(id){return IDX[id]?IDX[id].level:0;},
     counts(zoneId){const a=[0,0,0,0,0,0];L.ROLLS.forEach(r=>{if(!zoneId||r.z.id===zoneId)a[IDX[r.id].level]++;});return a;},
     today,
+    /* quick entry: many rolls at once, one save */
+    addInspections(list){list.forEach(x=>D.inspections.push({id:uid(),pos:x.pos,date:x.date||today(),level:x.level,by:x.by||'',note:x.note||''}));save();emit('inspection');},
+    setRollInfo(pos,patch){D.rolls[pos]=Object.assign({},D.rolls[pos],patch);save();emit('info');},
     addInspection(pos,{date,level,by,note}){D.inspections.push({id:uid(),pos,date:date||today(),level,by:by||'',note:note||''});D.demo=D.demo;save();emit('inspection');},
     addDamage(pos,{date,type,level,note,by}){D.damages.push({id:uid(),pos,date:date||today(),type,level,note:note||'',status:'open',by:by||''});save();emit('damage');},
     setDamageStatus(id,status){const x=D.damages.find(d=>d.id===id);if(x){x.status=status;save();emit('damage');}},
-    replace(pos,{date,newPhys,reason,by}){
-      const cur=D.rolls[pos]||{}; D.replacements.push({id:uid(),pos,date:date||today(),oldPhys:cur.phys||'',newPhys,reason:reason||'',by:by||''});
-      D.rolls[pos]={phys:newPhys,install:date||today()};
+    replace(pos,{date,newPhys,reason,by,maker}){
+      const cur=D.rolls[pos]||{}; D.replacements.push({id:uid(),pos,date:date||today(),oldPhys:cur.phys||'',oldMaker:cur.maker||'',newPhys,newMaker:maker||'',reason:reason||'',by:by||''});
+      D.rolls[pos]={phys:newPhys,install:date||today(),maker:maker||''};
       D.damages.forEach(x=>{if(x.pos===pos&&x.status==='open')x.status='closed';});
       delete D.plans[pos]; save(); emit('replace');
     },
