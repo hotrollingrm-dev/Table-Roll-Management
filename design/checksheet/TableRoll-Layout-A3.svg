@@ -1,0 +1,1321 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<title>Table Roll Layout · Roughing Mill Line (A3)</title>
+<defs><marker id="arr" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#8A95A5"/></marker></defs>
+<rect x="0.00" y="0.00" width="420.00" height="297.00" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0.3" />
+<text x="12.00" y="15.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="7.2" font-weight="700" fill="#141C27" text-anchor="start" >Table Roll Layout · Roughing Mill Line</text>
+<text x="12.00" y="21.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="400" fill="#4A5668" text-anchor="start" >ผังตำแหน่ง Table Roll โซน A–F · รวม 239 ลูก · มุมมองด้านบน ทิศทาง slab จากซ้ายไปขวา แล้วต่อแถวถัดไป</text>
+<text x="296.00" y="11.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.7" font-weight="400" fill="#8A95A5" text-anchor="start" >บริษัท</text>
+<text x="312.00" y="11.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.9" font-weight="600" fill="#141C27" text-anchor="start" >UACJ (Thailand) · Hot Rolling Mill</text>
+<text x="296.00" y="16.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.7" font-weight="400" fill="#8A95A5" text-anchor="start" >อ้างอิง</text>
+<text x="312.00" y="16.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.9" font-weight="600" fill="#141C27" text-anchor="start" >แบบ GA โซน A–F</text>
+<text x="296.00" y="21.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.7" font-weight="400" fill="#8A95A5" text-anchor="start" >ใช้กับ</text>
+<text x="312.00" y="21.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.9" font-weight="600" fill="#141C27" text-anchor="start" >Check sheet ตรวจรอยแตกผิว KRWS-HR-RM13-102</text>
+<line x1="12" y1="26" x2="408" y2="26" stroke="#141C27" stroke-width="0.6"/>
+<rect x="12.00" y="32.00" width="364.80" height="6.20" rx="1.2" fill="#3B6FD81F" stroke="none" stroke-width="0" />
+<rect x="12.00" y="32.00" width="6.20" height="6.20" rx="1.2" fill="#3B6FD8" stroke="none" stroke-width="0" />
+<text x="15.10" y="36.45" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >A</text>
+<text x="20.00" y="36.35" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.75" font-weight="600" fill="#141C27" text-anchor="start" >Mill Approach Table · No. 1–48 (จาก 95) · Ø300/262×2500</text>
+<rect x="14.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="13.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="13.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="15.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >1</text>
+<text x="15.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A1</text>
+<rect x="21.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="21.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="21.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="23.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >2</text>
+<text x="23.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A2</text>
+<rect x="29.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="28.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="28.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="31.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >3</text>
+<text x="31.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A3</text>
+<rect x="36.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="36.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="36.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="38.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >4</text>
+<text x="38.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A4</text>
+<rect x="44.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="44.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="44.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="46.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >5</text>
+<text x="46.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A5</text>
+<rect x="52.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="51.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="51.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="53.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >6</text>
+<text x="53.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A6</text>
+<rect x="59.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="59.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="59.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="61.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >7</text>
+<text x="61.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A7</text>
+<rect x="67.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="66.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="66.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="69.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >8</text>
+<text x="69.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A8</text>
+<rect x="74.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="74.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="74.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="76.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >9</text>
+<text x="76.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A9</text>
+<rect x="82.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="82.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="82.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="84.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >10</text>
+<text x="84.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A10</text>
+<rect x="90.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="89.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="89.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="91.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >11</text>
+<text x="91.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A11</text>
+<rect x="97.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="97.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="97.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="99.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >12</text>
+<text x="99.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A12</text>
+<rect x="105.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="104.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="104.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="107.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >13</text>
+<text x="107.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A13</text>
+<rect x="112.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="112.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="112.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="114.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >14</text>
+<text x="114.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A14</text>
+<rect x="120.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="120.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="120.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="122.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >15</text>
+<text x="122.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A15</text>
+<rect x="128.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="127.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="127.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="129.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >16</text>
+<text x="129.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A16</text>
+<rect x="135.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="135.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="135.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="137.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >17</text>
+<text x="137.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A17</text>
+<rect x="143.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="142.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="142.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="145.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >18</text>
+<text x="145.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A18</text>
+<rect x="150.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="150.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="150.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="152.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >19</text>
+<text x="152.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A19</text>
+<rect x="158.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="158.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="158.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="160.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >20</text>
+<text x="160.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A20</text>
+<rect x="166.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="165.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="165.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="167.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >21</text>
+<text x="167.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A21</text>
+<rect x="173.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="173.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="173.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="175.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >22</text>
+<text x="175.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A22</text>
+<rect x="181.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="180.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="180.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="183.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >23</text>
+<text x="183.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A23</text>
+<rect x="188.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="188.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="188.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="190.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >24</text>
+<text x="190.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A24</text>
+<rect x="196.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="196.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="196.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="198.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >25</text>
+<text x="198.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A25</text>
+<rect x="204.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="203.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="203.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="205.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >26</text>
+<text x="205.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A26</text>
+<rect x="211.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="211.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="211.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="213.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >27</text>
+<text x="213.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A27</text>
+<rect x="219.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="218.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="218.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="221.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >28</text>
+<text x="221.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A28</text>
+<rect x="226.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="226.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="226.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="228.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >29</text>
+<text x="228.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A29</text>
+<rect x="234.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="234.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="234.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="236.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >30</text>
+<text x="236.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A30</text>
+<rect x="242.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="241.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="241.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="243.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >31</text>
+<text x="243.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A31</text>
+<rect x="249.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="249.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="249.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="251.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >32</text>
+<text x="251.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A32</text>
+<rect x="257.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="256.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="256.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="259.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >33</text>
+<text x="259.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A33</text>
+<rect x="264.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="264.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="264.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="266.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >34</text>
+<text x="266.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A34</text>
+<rect x="272.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="272.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="272.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="274.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >35</text>
+<text x="274.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A35</text>
+<rect x="280.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="279.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="279.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="281.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >36</text>
+<text x="281.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A36</text>
+<rect x="287.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="287.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="287.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="289.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >37</text>
+<text x="289.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A37</text>
+<rect x="295.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="294.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="294.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="297.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >38</text>
+<text x="297.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A38</text>
+<rect x="302.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="302.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="302.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="304.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >39</text>
+<text x="304.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A39</text>
+<rect x="310.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="310.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="310.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="312.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >40</text>
+<text x="312.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A40</text>
+<rect x="318.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="317.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="317.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="319.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >41</text>
+<text x="319.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A41</text>
+<rect x="325.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="325.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="325.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="327.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >42</text>
+<text x="327.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A42</text>
+<rect x="333.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="332.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="332.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="335.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >43</text>
+<text x="335.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A43</text>
+<rect x="340.90" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="340.55" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="340.55" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="342.60" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >44</text>
+<text x="342.60" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A44</text>
+<rect x="348.50" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="348.15" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="348.15" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="350.20" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >45</text>
+<text x="350.20" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A45</text>
+<rect x="356.10" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="355.75" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="355.75" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="357.80" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >46</text>
+<text x="357.80" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A46</text>
+<rect x="363.70" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="363.35" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="363.35" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="365.40" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >47</text>
+<text x="365.40" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A47</text>
+<rect x="371.30" y="42.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="370.95" y="40.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="370.95" y="60.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="373.00" y="66.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >48</text>
+<text x="373.00" y="69.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A48</text>
+<text x="11.00" y="45.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >DS</text>
+<text x="11.00" y="60.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >WS</text>
+<text x="4.00" y="54.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="5" font-weight="700" fill="#8A95A5" text-anchor="middle" >1</text>
+<path d="M12,71.8 h362.79999999999995" stroke="#8A95A5" stroke-width="0.35" marker-end="url(#arr)"/>
+<rect x="12.00" y="75.00" width="357.20" height="6.20" rx="1.2" fill="#3B6FD81F" stroke="none" stroke-width="0" />
+<rect x="12.00" y="75.00" width="6.20" height="6.20" rx="1.2" fill="#3B6FD8" stroke="none" stroke-width="0" />
+<text x="15.10" y="79.45" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >A</text>
+<text x="20.00" y="79.35" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.75" font-weight="600" fill="#141C27" text-anchor="start" >Mill Approach Table · No. 49–95 · Ø300/262×2500</text>
+<rect x="14.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="13.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="13.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="15.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >49</text>
+<text x="15.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A49</text>
+<rect x="21.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="21.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="21.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="23.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >50</text>
+<text x="23.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A50</text>
+<rect x="29.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="28.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="28.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="31.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >51</text>
+<text x="31.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A51</text>
+<rect x="36.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="36.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="36.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="38.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >52</text>
+<text x="38.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A52</text>
+<rect x="44.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="44.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="44.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="46.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >53</text>
+<text x="46.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A53</text>
+<rect x="52.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="51.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="51.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="53.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >54</text>
+<text x="53.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A54</text>
+<rect x="59.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="59.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="59.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="61.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >55</text>
+<text x="61.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A55</text>
+<rect x="67.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="66.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="66.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="69.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >56</text>
+<text x="69.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A56</text>
+<rect x="74.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="74.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="74.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="76.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >57</text>
+<text x="76.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A57</text>
+<rect x="82.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="82.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="82.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="84.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >58</text>
+<text x="84.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A58</text>
+<rect x="90.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="89.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="89.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="91.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >59</text>
+<text x="91.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A59</text>
+<rect x="97.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="97.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="97.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="99.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >60</text>
+<text x="99.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A60</text>
+<rect x="105.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="104.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="104.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="107.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >61</text>
+<text x="107.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A61</text>
+<rect x="112.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="112.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="112.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="114.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >62</text>
+<text x="114.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A62</text>
+<rect x="120.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="120.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="120.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="122.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >63</text>
+<text x="122.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A63</text>
+<rect x="128.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="127.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="127.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="129.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >64</text>
+<text x="129.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A64</text>
+<rect x="135.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="135.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="135.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="137.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >65</text>
+<text x="137.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A65</text>
+<rect x="143.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="142.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="142.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="145.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >66</text>
+<text x="145.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A66</text>
+<rect x="150.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="150.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="150.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="152.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >67</text>
+<text x="152.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A67</text>
+<rect x="158.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="158.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="158.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="160.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >68</text>
+<text x="160.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A68</text>
+<rect x="166.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="165.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="165.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="167.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >69</text>
+<text x="167.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A69</text>
+<rect x="173.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="173.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="173.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="175.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >70</text>
+<text x="175.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A70</text>
+<rect x="181.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="180.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="180.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="183.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >71</text>
+<text x="183.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A71</text>
+<rect x="188.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="188.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="188.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="190.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >72</text>
+<text x="190.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A72</text>
+<rect x="196.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="196.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="196.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="198.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >73</text>
+<text x="198.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A73</text>
+<rect x="204.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="203.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="203.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="205.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >74</text>
+<text x="205.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A74</text>
+<rect x="211.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="211.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="211.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="213.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >75</text>
+<text x="213.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A75</text>
+<rect x="219.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="218.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="218.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="221.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >76</text>
+<text x="221.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A76</text>
+<rect x="226.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="226.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="226.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="228.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >77</text>
+<text x="228.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A77</text>
+<rect x="234.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="234.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="234.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="236.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >78</text>
+<text x="236.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A78</text>
+<rect x="242.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="241.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="241.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="243.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >79</text>
+<text x="243.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A79</text>
+<rect x="249.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="249.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="249.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="251.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >80</text>
+<text x="251.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A80</text>
+<rect x="257.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="256.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="256.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="259.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >81</text>
+<text x="259.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A81</text>
+<rect x="264.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="264.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="264.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="266.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >82</text>
+<text x="266.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A82</text>
+<rect x="272.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="272.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="272.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="274.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >83</text>
+<text x="274.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A83</text>
+<rect x="280.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="279.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="279.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="281.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >84</text>
+<text x="281.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A84</text>
+<rect x="287.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="287.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="287.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="289.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >85</text>
+<text x="289.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A85</text>
+<rect x="295.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="294.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="294.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="297.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >86</text>
+<text x="297.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A86</text>
+<rect x="302.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="302.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="302.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="304.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >87</text>
+<text x="304.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A87</text>
+<rect x="310.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="310.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="310.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="312.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >88</text>
+<text x="312.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A88</text>
+<rect x="318.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="317.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="317.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="319.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >89</text>
+<text x="319.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A89</text>
+<rect x="325.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="325.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="325.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="327.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >90</text>
+<text x="327.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A90</text>
+<rect x="333.30" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="332.95" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="332.95" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="335.00" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >91</text>
+<text x="335.00" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A91</text>
+<rect x="340.90" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="340.55" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="340.55" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="342.60" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >92</text>
+<text x="342.60" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A92</text>
+<rect x="348.50" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="348.15" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="348.15" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="350.20" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >93</text>
+<text x="350.20" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A93</text>
+<rect x="356.10" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="355.75" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="355.75" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="357.80" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >94</text>
+<text x="357.80" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A94</text>
+<rect x="363.70" y="85.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="363.35" y="83.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="363.35" y="103.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="365.40" y="109.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >95</text>
+<text x="365.40" y="112.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#3B6FD8" text-anchor="middle" >A95</text>
+<text x="11.00" y="88.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >DS</text>
+<text x="11.00" y="103.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >WS</text>
+<text x="4.00" y="97.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="5" font-weight="700" fill="#8A95A5" text-anchor="middle" >2</text>
+<path d="M12,114.8 h355.2" stroke="#8A95A5" stroke-width="0.35" marker-end="url(#arr)"/>
+<rect x="12.00" y="118.00" width="387.60" height="6.20" rx="1.2" fill="#14957C1F" stroke="none" stroke-width="0" />
+<rect x="12.00" y="118.00" width="6.20" height="6.20" rx="1.2" fill="#14957C" stroke="none" stroke-width="0" />
+<text x="15.10" y="122.45" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >B</text>
+<text x="20.00" y="122.35" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.75" font-weight="600" fill="#141C27" text-anchor="start" >Slab Receiving Table · No. 96–146 · 51 ลูก · Ø347/300×2540</text>
+<rect x="14.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="13.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="13.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="15.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >96</text>
+<text x="15.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B1</text>
+<rect x="21.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="21.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="21.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="23.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >97</text>
+<text x="23.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B2</text>
+<rect x="29.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="28.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="28.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="31.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >98</text>
+<text x="31.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B3</text>
+<rect x="36.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="36.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="36.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="38.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >99</text>
+<text x="38.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B4</text>
+<rect x="44.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="44.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="44.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="46.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >100</text>
+<text x="46.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B5</text>
+<rect x="52.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="51.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="51.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="53.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >101</text>
+<text x="53.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B6</text>
+<rect x="59.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="59.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="59.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="61.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >102</text>
+<text x="61.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B7</text>
+<rect x="67.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="66.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="66.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="69.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >103</text>
+<text x="69.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B8</text>
+<rect x="74.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="74.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="74.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="76.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >104</text>
+<text x="76.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B9</text>
+<rect x="82.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="82.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="82.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="84.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >105</text>
+<text x="84.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B10</text>
+<rect x="90.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="89.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="89.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="91.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >106</text>
+<text x="91.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B11</text>
+<rect x="97.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="97.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="97.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="99.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >107</text>
+<text x="99.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B12</text>
+<rect x="105.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="104.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="104.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="107.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >108</text>
+<text x="107.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B13</text>
+<rect x="112.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="112.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="112.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="114.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >109</text>
+<text x="114.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B14</text>
+<rect x="120.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="120.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="120.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="122.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >110</text>
+<text x="122.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B15</text>
+<rect x="128.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="127.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="127.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="129.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >111</text>
+<text x="129.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B16</text>
+<rect x="135.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="135.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="135.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="137.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >112</text>
+<text x="137.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B17</text>
+<rect x="143.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="142.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="142.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="145.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >113</text>
+<text x="145.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B18</text>
+<rect x="150.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="150.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="150.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="152.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >114</text>
+<text x="152.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B19</text>
+<rect x="158.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="158.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="158.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="160.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >115</text>
+<text x="160.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B20</text>
+<rect x="166.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="165.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="165.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="167.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >116</text>
+<text x="167.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B21</text>
+<rect x="173.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="173.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="173.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="175.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >117</text>
+<text x="175.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B22</text>
+<rect x="181.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="180.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="180.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="183.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >118</text>
+<text x="183.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B23</text>
+<rect x="188.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="188.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="188.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="190.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >119</text>
+<text x="190.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B24</text>
+<rect x="196.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="196.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="196.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="198.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >120</text>
+<text x="198.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B25</text>
+<rect x="204.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="203.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="203.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="205.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >121</text>
+<text x="205.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B26</text>
+<rect x="211.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="211.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="211.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="213.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >122</text>
+<text x="213.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B27</text>
+<rect x="219.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="218.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="218.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="221.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >123</text>
+<text x="221.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B28</text>
+<rect x="226.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="226.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="226.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="228.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >124</text>
+<text x="228.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B29</text>
+<rect x="234.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="234.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="234.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="236.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >125</text>
+<text x="236.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B30</text>
+<rect x="242.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="241.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="241.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="243.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >126</text>
+<text x="243.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B31</text>
+<rect x="249.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="249.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="249.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="251.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >127</text>
+<text x="251.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B32</text>
+<rect x="257.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="256.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="256.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="259.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >128</text>
+<text x="259.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B33</text>
+<rect x="264.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="264.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="264.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="266.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >129</text>
+<text x="266.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B34</text>
+<rect x="272.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="272.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="272.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="274.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >130</text>
+<text x="274.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B35</text>
+<rect x="280.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="279.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="279.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="281.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >131</text>
+<text x="281.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B36</text>
+<rect x="287.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="287.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="287.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="289.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >132</text>
+<text x="289.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B37</text>
+<rect x="295.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="294.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="294.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="297.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >133</text>
+<text x="297.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B38</text>
+<rect x="302.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="302.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="302.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="304.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >134</text>
+<text x="304.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B39</text>
+<rect x="310.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="310.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="310.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="312.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >135</text>
+<text x="312.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B40</text>
+<rect x="318.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="317.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="317.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="319.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >136</text>
+<text x="319.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B41</text>
+<rect x="325.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="325.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="325.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="327.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >137</text>
+<text x="327.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B42</text>
+<rect x="333.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="332.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="332.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="335.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >138</text>
+<text x="335.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B43</text>
+<rect x="340.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="340.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="340.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="342.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >139</text>
+<text x="342.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B44</text>
+<rect x="348.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="348.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="348.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="350.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >140</text>
+<text x="350.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B45</text>
+<rect x="356.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="355.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="355.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="357.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >141</text>
+<text x="357.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B46</text>
+<rect x="363.70" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="363.35" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="363.35" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="365.40" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >142</text>
+<text x="365.40" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B47</text>
+<rect x="371.30" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="370.95" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="370.95" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="373.00" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >143</text>
+<text x="373.00" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B48</text>
+<rect x="378.90" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="378.55" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="378.55" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="380.60" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >144</text>
+<text x="380.60" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B49</text>
+<rect x="386.50" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="386.15" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="386.15" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="388.20" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >145</text>
+<text x="388.20" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B50</text>
+<rect x="394.10" y="128.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="393.75" y="126.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="393.75" y="146.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="395.80" y="152.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >146</text>
+<text x="395.80" y="155.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#14957C" text-anchor="middle" >B51</text>
+<text x="11.00" y="131.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >DS</text>
+<text x="11.00" y="146.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >WS</text>
+<text x="4.00" y="140.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="5" font-weight="700" fill="#8A95A5" text-anchor="middle" >3</text>
+<path d="M12,157.8 h385.59999999999997" stroke="#8A95A5" stroke-width="0.35" marker-end="url(#arr)"/>
+<rect x="12.00" y="169.00" width="9.00" height="23.00" rx="1.2" fill="#F3F5F8" stroke="#8A95A5" stroke-width="0.3" stroke-dasharray="1.2 0.8"/>
+<text x="16.50" y="181.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="middle" transform="rotate(-90 16.50 181.50)">EDGER</text>
+<rect x="23.50" y="161.00" width="129.20" height="6.20" rx="1.2" fill="#7A5BD01F" stroke="none" stroke-width="0" />
+<rect x="23.50" y="161.00" width="6.20" height="6.20" rx="1.2" fill="#7A5BD0" stroke="none" stroke-width="0" />
+<text x="26.60" y="165.45" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >C</text>
+<text x="31.50" y="165.35" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.75" font-weight="600" fill="#141C27" text-anchor="start" >R-Mill Entry · No. 147–163 · Ø347/255</text>
+<rect x="25.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="25.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="25.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="27.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >147</text>
+<text x="27.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C1</text>
+<rect x="33.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="32.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="32.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="34.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >148</text>
+<text x="34.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C2</text>
+<rect x="40.80" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="40.45" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="40.45" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="42.50" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >149</text>
+<text x="42.50" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C3</text>
+<rect x="48.40" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="48.05" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="48.05" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="50.10" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >150</text>
+<text x="50.10" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C4</text>
+<rect x="56.00" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="55.65" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="55.65" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="57.70" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >151</text>
+<text x="57.70" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C5</text>
+<rect x="63.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="63.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="63.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="65.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >152</text>
+<text x="65.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C6</text>
+<rect x="71.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="70.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="70.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="72.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >153</text>
+<text x="72.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C7</text>
+<rect x="78.80" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="78.45" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="78.45" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="80.50" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >154</text>
+<text x="80.50" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C8</text>
+<rect x="86.40" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="86.05" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="86.05" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="88.10" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >155</text>
+<text x="88.10" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C9</text>
+<rect x="94.00" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="93.65" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="93.65" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="95.70" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >156</text>
+<text x="95.70" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C10</text>
+<rect x="101.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="101.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="101.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="103.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >157</text>
+<text x="103.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C11</text>
+<rect x="109.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="108.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="108.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="110.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >158</text>
+<text x="110.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C12</text>
+<rect x="116.80" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="116.45" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="116.45" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="118.50" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >159</text>
+<text x="118.50" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C13</text>
+<rect x="124.40" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="124.05" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="124.05" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="126.10" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >160</text>
+<text x="126.10" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C14</text>
+<rect x="132.00" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="131.65" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="131.65" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="133.70" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >161</text>
+<text x="133.70" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C15</text>
+<rect x="139.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="139.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="139.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="141.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >162</text>
+<text x="141.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C16</text>
+<rect x="147.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="146.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="146.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="148.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >163</text>
+<text x="148.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C17</text>
+<rect x="155.20" y="161.00" width="73.80" height="6.20" rx="1.2" fill="#D2691E1F" stroke="none" stroke-width="0" />
+<rect x="155.20" y="161.00" width="6.20" height="6.20" rx="1.2" fill="#D2691E" stroke="none" stroke-width="0" />
+<text x="158.30" y="165.45" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >D</text>
+<text x="163.20" y="165.35" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.75" font-weight="600" fill="#141C27" text-anchor="start" >Mill Feed (ในแท่น Mill) · EN ขาเข้า / DL ขาออก</text>
+<rect x="157.30" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="156.95" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="156.95" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="159.00" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >EN4</text>
+<rect x="164.90" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="164.55" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="164.55" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="166.60" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >EN3</text>
+<rect x="172.50" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="172.15" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="172.15" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="174.20" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >EN2</text>
+<rect x="180.10" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="179.75" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="179.75" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="181.80" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >EN1</text>
+<rect x="186.10" y="169.00" width="12.00" height="23.00" rx="1.2" fill="#E4EBF7" stroke="#3D6DB6" stroke-width="0.4" />
+<text x="192.10" y="181.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="700" fill="#3D6DB6" text-anchor="middle" transform="rotate(-90 192.10 181.50)">R-MILL</text>
+<rect x="200.70" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="200.35" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="200.35" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="202.40" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >DL1</text>
+<rect x="208.30" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="207.95" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="207.95" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="210.00" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >DL2</text>
+<rect x="215.90" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="215.55" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="215.55" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="217.60" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >DL3</text>
+<rect x="223.50" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="223.15" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="223.15" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="225.20" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >DL4</text>
+<rect x="231.50" y="161.00" width="136.80" height="6.20" rx="1.2" fill="#1C93C41F" stroke="none" stroke-width="0" />
+<rect x="231.50" y="161.00" width="6.20" height="6.20" rx="1.2" fill="#1C93C4" stroke="none" stroke-width="0" />
+<text x="234.60" y="165.45" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >E</text>
+<text x="239.50" y="165.35" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.75" font-weight="600" fill="#141C27" text-anchor="start" >R-Mill Delivery · No. 172–189 · Ø367/322</text>
+<rect x="233.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="233.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="233.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="235.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >172</text>
+<text x="235.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E1</text>
+<rect x="241.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="240.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="240.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="242.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >173</text>
+<text x="242.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E2</text>
+<rect x="248.80" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="248.45" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="248.45" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="250.50" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >174</text>
+<text x="250.50" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E3</text>
+<rect x="256.40" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="256.05" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="256.05" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="258.10" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >175</text>
+<text x="258.10" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E4</text>
+<rect x="264.00" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="263.65" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="263.65" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="265.70" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >176</text>
+<text x="265.70" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E5</text>
+<rect x="271.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="271.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="271.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="273.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >177</text>
+<text x="273.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E6</text>
+<rect x="279.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="278.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="278.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="280.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >178</text>
+<text x="280.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E7</text>
+<rect x="286.80" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="286.45" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="286.45" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="288.50" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >179</text>
+<text x="288.50" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E8</text>
+<rect x="294.40" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="294.05" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="294.05" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="296.10" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >180</text>
+<text x="296.10" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E9</text>
+<rect x="302.00" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="301.65" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="301.65" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="303.70" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >181</text>
+<text x="303.70" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E10</text>
+<rect x="309.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="309.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="309.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="311.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >182</text>
+<text x="311.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E11</text>
+<rect x="317.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="316.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="316.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="318.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >183</text>
+<text x="318.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E12</text>
+<rect x="324.80" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="324.45" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="324.45" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="326.50" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >184</text>
+<text x="326.50" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E13</text>
+<rect x="332.40" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="332.05" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="332.05" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="334.10" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >185</text>
+<text x="334.10" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E14</text>
+<rect x="340.00" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="339.65" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="339.65" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="341.70" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >186</text>
+<text x="341.70" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E15</text>
+<rect x="347.60" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="347.25" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="347.25" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="349.30" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >187</text>
+<text x="349.30" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E16</text>
+<rect x="355.20" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="354.85" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="354.85" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="356.90" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >188</text>
+<text x="356.90" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E17</text>
+<rect x="362.80" y="171.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="362.45" y="169.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="362.45" y="189.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="364.50" y="195.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >189</text>
+<text x="364.50" y="198.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#1C93C4" text-anchor="middle" >E18</text>
+<text x="11.00" y="174.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >DS</text>
+<text x="11.00" y="189.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >WS</text>
+<text x="4.00" y="183.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="5" font-weight="700" fill="#8A95A5" text-anchor="middle" >4</text>
+<path d="M12,200.8 h354.30000000000024" stroke="#8A95A5" stroke-width="0.35" marker-end="url(#arr)"/>
+<rect x="12.00" y="204.00" width="380.00" height="6.20" rx="1.2" fill="#B04A7A1F" stroke="none" stroke-width="0" />
+<rect x="12.00" y="204.00" width="6.20" height="6.20" rx="1.2" fill="#B04A7A" stroke="none" stroke-width="0" />
+<text x="15.10" y="208.45" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="3.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >F</text>
+<text x="20.00" y="208.35" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.75" font-weight="600" fill="#141C27" text-anchor="start" >150mm Shear Entry Table · No. 190–239 · 50 ลูก · Ø347/255×2540</text>
+<rect x="14.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="13.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="13.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="15.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >190</text>
+<text x="15.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F1</text>
+<rect x="21.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="21.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="21.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="23.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >191</text>
+<text x="23.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F2</text>
+<rect x="29.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="28.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="28.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="31.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >192</text>
+<text x="31.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F3</text>
+<rect x="36.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="36.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="36.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="38.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >193</text>
+<text x="38.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F4</text>
+<rect x="44.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="44.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="44.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="46.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >194</text>
+<text x="46.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F5</text>
+<rect x="52.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="51.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="51.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="53.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >195</text>
+<text x="53.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F6</text>
+<rect x="59.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="59.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="59.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="61.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >196</text>
+<text x="61.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F7</text>
+<rect x="67.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="66.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="66.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="69.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >197</text>
+<text x="69.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F8</text>
+<rect x="74.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="74.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="74.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="76.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >198</text>
+<text x="76.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F9</text>
+<rect x="82.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="82.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="82.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="84.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >199</text>
+<text x="84.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F10</text>
+<rect x="90.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="89.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="89.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="91.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >200</text>
+<text x="91.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F11</text>
+<rect x="97.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="97.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="97.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="99.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >201</text>
+<text x="99.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F12</text>
+<rect x="105.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="104.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="104.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="107.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >202</text>
+<text x="107.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F13</text>
+<rect x="112.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="112.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="112.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="114.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >203</text>
+<text x="114.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F14</text>
+<rect x="120.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="120.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="120.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="122.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >204</text>
+<text x="122.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F15</text>
+<rect x="128.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="127.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="127.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="129.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >205</text>
+<text x="129.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F16</text>
+<rect x="135.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="135.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="135.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="137.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >206</text>
+<text x="137.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F17</text>
+<rect x="143.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="142.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="142.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="145.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >207</text>
+<text x="145.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F18</text>
+<rect x="150.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="150.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="150.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="152.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >208</text>
+<text x="152.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F19</text>
+<rect x="158.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="158.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="158.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="160.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >209</text>
+<text x="160.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F20</text>
+<rect x="166.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="165.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="165.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="167.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >210</text>
+<text x="167.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F21</text>
+<rect x="173.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="173.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="173.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="175.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >211</text>
+<text x="175.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F22</text>
+<rect x="181.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="180.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="180.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="183.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >212</text>
+<text x="183.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F23</text>
+<rect x="188.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="188.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="188.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="190.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >213</text>
+<text x="190.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F24</text>
+<rect x="196.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="196.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="196.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="198.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >214</text>
+<text x="198.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F25</text>
+<rect x="204.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="203.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="203.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="205.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >215</text>
+<text x="205.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F26</text>
+<rect x="211.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="211.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="211.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="213.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >216</text>
+<text x="213.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F27</text>
+<rect x="219.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="218.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="218.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="221.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >217</text>
+<text x="221.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F28</text>
+<rect x="226.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="226.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="226.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="228.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >218</text>
+<text x="228.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F29</text>
+<rect x="234.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="234.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="234.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="236.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >219</text>
+<text x="236.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F30</text>
+<rect x="242.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="241.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="241.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="243.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >220</text>
+<text x="243.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F31</text>
+<rect x="249.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="249.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="249.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="251.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >221</text>
+<text x="251.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F32</text>
+<rect x="257.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="256.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="256.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="259.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >222</text>
+<text x="259.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F33</text>
+<rect x="264.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="264.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="264.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="266.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >223</text>
+<text x="266.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F34</text>
+<rect x="272.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="272.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="272.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="274.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >224</text>
+<text x="274.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F35</text>
+<rect x="280.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="279.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="279.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="281.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >225</text>
+<text x="281.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F36</text>
+<rect x="287.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="287.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="287.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="289.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >226</text>
+<text x="289.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F37</text>
+<rect x="295.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="294.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="294.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="297.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >227</text>
+<text x="297.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F38</text>
+<rect x="302.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="302.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="302.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="304.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >228</text>
+<text x="304.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F39</text>
+<rect x="310.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="310.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="310.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="312.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >229</text>
+<text x="312.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F40</text>
+<rect x="318.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="317.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="317.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="319.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >230</text>
+<text x="319.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F41</text>
+<rect x="325.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="325.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="325.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="327.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >231</text>
+<text x="327.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F42</text>
+<rect x="333.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="332.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="332.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="335.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >232</text>
+<text x="335.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F43</text>
+<rect x="340.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="340.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="340.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="342.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >233</text>
+<text x="342.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F44</text>
+<rect x="348.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="348.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="348.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="350.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >234</text>
+<text x="350.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F45</text>
+<rect x="356.10" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="355.75" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="355.75" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="357.80" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >235</text>
+<text x="357.80" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F46</text>
+<rect x="363.70" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="363.35" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="363.35" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="365.40" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >236</text>
+<text x="365.40" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F47</text>
+<rect x="371.30" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="370.95" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="370.95" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="373.00" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >237</text>
+<text x="373.00" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F48</text>
+<rect x="378.90" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="378.55" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="378.55" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="380.60" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >238</text>
+<text x="380.60" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F49</text>
+<rect x="386.50" y="214.00" width="3.40" height="19.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="386.15" y="212.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="386.15" y="232.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="388.20" y="238.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >239</text>
+<text x="388.20" y="241.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#B04A7A" text-anchor="middle" >F50</text>
+<rect x="395.00" y="212.00" width="9.00" height="23.00" rx="1.2" fill="#F3F5F8" stroke="#8A95A5" stroke-width="0.3" stroke-dasharray="1.2 0.8"/>
+<text x="399.50" y="224.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="middle" transform="rotate(-90 399.50 224.50)">150 SH</text>
+<text x="11.00" y="217.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >DS</text>
+<text x="11.00" y="232.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.1" font-weight="600" fill="#8A95A5" text-anchor="end" >WS</text>
+<text x="4.00" y="226.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="5" font-weight="700" fill="#8A95A5" text-anchor="middle" >5</text>
+<path d="M12,243.8 h378.0" stroke="#8A95A5" stroke-width="0.35" marker-end="url(#arr)"/>
+<line x1="12" y1="243" x2="408" y2="243" stroke="#C9D1DC" stroke-width="0.4"/>
+<text x="12.00" y="247.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >โซน</text>
+<text x="24.00" y="247.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >ชื่อโซน</text>
+<text x="88.00" y="247.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >จำนวน</text>
+<text x="104.00" y="247.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >No.</text>
+<text x="140.00" y="247.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >รหัสในแผน</text>
+<text x="176.00" y="247.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >ขนาด Ø ปลาย/กลาง × ยาว (mm)</text>
+<rect x="12.00" y="248.90" width="4.20" height="4.20" rx="0.8" fill="#3B6FD8" stroke="none" stroke-width="0.3" />
+<text x="14.10" y="252.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >A</text>
+<text x="24.00" y="252.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="400" fill="#141C27" text-anchor="start" >Mill Approach Table</text>
+<text x="98.00" y="252.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="end" >95</text>
+<text x="104.00" y="252.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >1–95</text>
+<text x="140.00" y="252.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >A1–A95</text>
+<text x="176.00" y="252.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >300 / 262 × 2500</text>
+<rect x="12.00" y="253.50" width="4.20" height="4.20" rx="0.8" fill="#14957C" stroke="none" stroke-width="0.3" />
+<text x="14.10" y="256.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >B</text>
+<text x="24.00" y="256.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="400" fill="#141C27" text-anchor="start" >Slab Receiving Table</text>
+<text x="98.00" y="256.60" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="end" >51</text>
+<text x="104.00" y="256.60" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >96–146</text>
+<text x="140.00" y="256.60" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >B1–B51</text>
+<text x="176.00" y="256.60" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >347 / 300 × 2540</text>
+<rect x="12.00" y="258.10" width="4.20" height="4.20" rx="0.8" fill="#7A5BD0" stroke="none" stroke-width="0.3" />
+<text x="14.10" y="261.20" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >C</text>
+<text x="24.00" y="261.20" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="400" fill="#141C27" text-anchor="start" >R-Mill Entry Table</text>
+<text x="98.00" y="261.20" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="end" >17</text>
+<text x="104.00" y="261.20" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >147–163</text>
+<text x="140.00" y="261.20" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >C1–C17</text>
+<text x="176.00" y="261.20" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >347 / 255 × 2540</text>
+<rect x="12.00" y="262.70" width="4.20" height="4.20" rx="0.8" fill="#D2691E" stroke="none" stroke-width="0.3" />
+<text x="14.10" y="265.80" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >D</text>
+<text x="24.00" y="265.80" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="400" fill="#141C27" text-anchor="start" >Roughing Mill Feed Roller Table</text>
+<text x="98.00" y="265.80" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="end" >8</text>
+<text x="104.00" y="265.80" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >EN1–4, DL1–4</text>
+<text x="140.00" y="265.80" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >D-EN / D-DL</text>
+<text x="176.00" y="265.80" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >417 / 397 × 2400</text>
+<rect x="12.00" y="267.30" width="4.20" height="4.20" rx="0.8" fill="#1C93C4" stroke="none" stroke-width="0.3" />
+<text x="14.10" y="270.40" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >E</text>
+<text x="24.00" y="270.40" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="400" fill="#141C27" text-anchor="start" >R-Mill Delivery Table</text>
+<text x="98.00" y="270.40" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="end" >18</text>
+<text x="104.00" y="270.40" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >172–189</text>
+<text x="140.00" y="270.40" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >E1–E18</text>
+<text x="176.00" y="270.40" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >367 / 322 × 2500</text>
+<rect x="12.00" y="271.90" width="4.20" height="4.20" rx="0.8" fill="#B04A7A" stroke="none" stroke-width="0.3" />
+<text x="14.10" y="275.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="700" fill="#FFFFFF" text-anchor="middle" >F</text>
+<text x="24.00" y="275.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="400" fill="#141C27" text-anchor="start" >150mm Shear Entry Table</text>
+<text x="98.00" y="275.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="end" >50</text>
+<text x="104.00" y="275.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >190–239</text>
+<text x="140.00" y="275.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >F1–F50</text>
+<text x="176.00" y="275.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.5" font-weight="400" fill="#141C27" text-anchor="start" >347 / 255 × 2540</text>
+<line x1="12" y1="276.20000000000005" x2="230" y2="276.20000000000005" stroke="#C9D1DC" stroke-width="0.3"/>
+<text x="24.00" y="279.60" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="start" >รวมทั้งไลน์</text>
+<text x="98.00" y="279.60" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.6" font-weight="700" fill="#141C27" text-anchor="end" >239</text>
+<text x="250.00" y="247.00" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >วิธีอ่าน</text>
+<rect x="250.10" y="250.00" width="3.40" height="9.00" rx="1.2" fill="#E9EDF2" stroke="#4A5668" stroke-width="0.28" />
+<rect x="249.75" y="248.60" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<rect x="249.75" y="258.80" width="4.10" height="1.60" rx="0.3" fill="#AEB7C2" stroke="#4A5668" stroke-width="0.2" />
+<text x="251.80" y="264.00" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="2.75" font-weight="700" fill="#141C27" text-anchor="middle" >152</text>
+<text x="251.80" y="267.10" font-family="'JetBrains Mono','Consolas','Courier New',monospace" font-size="1.9" font-weight="600" fill="#7A5BD0" text-anchor="middle" >C6</text>
+<text x="258.00" y="253.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.4" font-weight="400" fill="#141C27" text-anchor="start" >ตัวเลขใหญ่ = No. ลูก (เลขที่ใช้ในแอป)</text>
+<text x="258.00" y="257.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.4" font-weight="400" fill="#141C27" text-anchor="start" >ตัวเลขเล็กสี = รหัสในแผนเปลี่ยน (โซน + ลำดับในโซน)</text>
+<text x="258.00" y="261.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.4" font-weight="400" fill="#141C27" text-anchor="start" >DS = Drive side · WS = Work side (ฝั่งมอเตอร์)</text>
+<text x="258.00" y="265.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.4" font-weight="400" fill="#141C27" text-anchor="start" >ลูกศร = ทิศทาง slab · เลขเทาซ้ายสุด = ลำดับแถว อ่านแถว 1 → 5</text>
+<text x="250.00" y="272.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.5" font-weight="600" fill="#4A5668" text-anchor="start" >หมายเหตุ</text>
+<text x="250.00" y="276.50" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.3" font-weight="400" fill="#4A5668" text-anchor="start" >ระยะห่างในรูปเท่ากันทุกลูก ไม่ใช่มาตราส่วนจริง ลำดับลูกตามแบบ GA</text>
+<text x="250.00" y="280.30" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.3" font-weight="400" fill="#4A5668" text-anchor="start" >โซน F: แบบ GA มี 50 ตำแหน่ง แต่ตารางสเปกระบุ 40 ลูก ควรตรวจนับหน้างาน</text>
+<text x="250.00" y="284.10" font-family="'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI','Tahoma',sans-serif" font-size="2.3" font-weight="400" fill="#4A5668" text-anchor="start" >โซน D: ชื่อ EN/DL ตั้งขึ้นเพื่อระบุตำแหน่ง แบบไม่มีเลขลูก</text>
+</svg>
