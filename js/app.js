@@ -7,6 +7,11 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const CRIT=window.TRM_REF.CRITERIA, PLANREF=window.TRM_REF.PLAN;
 const LV={0:'ยังไม่ตรวจ'}, LVTH={};
 [1,2,3,4,5].forEach(k=>{const c=CRIT.levels[k];LV[k]=c.verdict+(c.verdict==='OK'&&k===4?' เฝ้าติดตาม':'');LVTH[k]=c.name;});
+/* roll size classes: zones whose rolls share body Ø end / Ø mid × length use the same roll (interchangeable spares) */
+const SIZE_HUES=['#0E8F9A','#7B5BD3','#B27434','#C2508A','#4F6688'];
+const SIZES=(()=>{const m=new Map();ZONES.forEach(z=>{const k=`${Math.round(z.dEnd*1000)}/${Math.round(z.dMid*1000)}×${Math.round(z.len*1000)}`;if(!m.has(k))m.set(k,{key:k,dEnd:Math.round(z.dEnd*1000),dMid:Math.round(z.dMid*1000),len:Math.round(z.len*1000),type:z.type.split('·')[0].trim(),zones:[]});m.get(k).zones.push(z);});
+  return [...m.values()].sort((a,b)=>a.dEnd-b.dEnd||a.dMid-b.dMid).map((c,i)=>Object.assign(c,{id:'S'+(i+1),color:SIZE_HUES[i%SIZE_HUES.length],count:c.zones.reduce((n,z)=>n+z.count,0)}));})();
+const sizeOf=z=>SIZES.find(c=>c.zones.includes(z));
 const sevText=l=>l?`L${l} · ${LV[l]} · ${LVTH[l]}`:'ยังไม่ตรวจ';
 const sevBadge=(l,cls='')=>l?`<span class="sev l${l} ${cls}" style="--c:var(--l${l})" title="Level ${l} · ${LV[l]}">${l}</span>`:`<span class="sev ni ${cls}" title="ยังไม่ตรวจ">–</span>`;
 const TH_M=['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
@@ -33,19 +38,20 @@ const ICON={
 const ic=(k,st='')=>`<svg class="i" viewBox="0 0 24 24" style="${st}">${ICON[k]}</svg>`;
 
 /* ---------------- UI state ---------------- */
-const ui={page:null,zone:null,sel:null,tab:'zones',action:null,
+const ui={colorBy:'sev',sizeF:new Set(),page:null,zone:null,sel:null,tab:'zones',action:null,
   f:{levels:new Set(),ni:false,dmg:false,plan:false,q:'',scope:'zone'},sort:'pos',view:'grid',pg:0,sheet:'half',findIdx:0};
 const PER={grid:24,list:12};
 const pos=r=>r.i;
 const matches=r=>{
   const v=ST.roll(r.id), f=ui.f;
+  if(ui.sizeF.size && !ui.sizeF.has(sizeOf(r.z).id)) return false;
   const lvOn=f.levels.size||f.ni;
   if(lvOn && !((v.level&&f.levels.has(v.level))||(f.ni&&!v.level))) return false;
   if(f.dmg && !v.openDmg.length) return false;
   if(f.plan && !v.plan) return false;
   return true;
 };
-const anyFilter=()=>ui.f.levels.size||ui.f.ni||ui.f.dmg||ui.f.plan;
+const anyFilter=()=>ui.f.levels.size||ui.f.ni||ui.f.dmg||ui.f.plan||ui.sizeF.size;
 
 /* ---------------- toast ---------------- */
 let toastT; function toast(msg,detail='',kind='ok'){const t=$('#toast');t.innerHTML=tile(kind,48)+`<div><div class="tt">${esc(msg)}</div>${detail?`<div class="td">${esc(detail)}</div>`:''}</div>`;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),3800);}
@@ -76,21 +82,50 @@ let sceneStarted=false;
 function ensureScene(){
   if(sceneStarted) return; sceneStarted=true;
   if(!window.THREE||!THREE.OrbitControls||!THREE.CSS2DRenderer){$('#loading').innerHTML='<div class="emptyst"><b>โหลดโมเดล 3D ไม่สำเร็จ</b>เช็กการเชื่อมต่ออินเทอร์เน็ต แล้วรีเฟรชหน้าอีกครั้ง ข้อมูลที่บันทึกไว้ยังอยู่ครบ</div>';return;}
-  SC.init($('#stage'),{onPick:r=>selectRoll(r,{fly:true}),onHover:hoverTip});
-  SC.setColorSource(r=>ST.level(r.id),matches);
+  SC.init($('#stage'),{onPick:(r,e)=>r?peekRoll(r,e):hideMini(),onHover:hoverTip,onCam:hideMini});
+  applyColorMode();
   $('#loading').classList.add('done');
   applySheet();
 }
-function hoverTip(r,e){const t=$('#tip');if(!r){t.hidden=true;return;}const v=ST.roll(r.id);t.hidden=false;t.style.left=e.clientX+'px';t.style.top=e.clientY+'px';t.innerHTML=`<b class="mono">${esc(r.id)}</b> · Zone ${r.z.id} · ${v.level?'L'+v.level+' '+LV[v.level]:'ยังไม่ตรวจ'}`;}
+/* quiet spec card for a tapped roll — the sheet and camera stay where they are */
+let miniRoll=null;
+function peekRoll(r,e){
+  hideTip(); miniRoll=r; ui.sel=r; SC.ready&&SC.select(r);
+  const z=r.z, v=ST.roll(r.id), c=sizeOf(z), cr=v.level?CRIT.levels[v.level]:null, kw=(z.motor.match(/([\d.]+)\s*kW/)||[])[1];
+  const m=$('#mini');
+  m.innerHTML=`<div class="mh"><b class="mono">${esc(r.id)}</b><span class="mono sevname">${esc(v.code)}</span><span class="sp"></span>${sevBadge(v.level)}<button class="mx" data-mclose aria-label="ปิด">${ic('x')}</button></div>
+    <dl class="mspec"><dt>ขนาด</dt><dd class="mono">Ø${c.dEnd} / ${c.dMid} × ${c.len}<small> mm</small></dd>
+    <dt>หมวด</dt><dd><span class="szchip" style="--c:${c.color}">${esc(c.type)}</span> <span class="sevname">ใช้ร่วมโซน ${c.zones.map(q=>q.id).join(', ')}</span></dd>
+    <dt>โซน</dt><dd>${z.id} · ${esc(z.name)}</dd>
+    <dt>มอเตอร์</dt><dd class="mono">${kw?kw+' kW':'—'}<small> · pitch ${esc(z.pitchTxt)}</small></dd>
+    <dt>สภาพ</dt><dd>${cr?`${cr.verdict} · ${esc(cr.name)}`:'ยังไม่ตรวจ'}${v.plan?` <span class="sevname">· แผน ${fmtPlan(v.plan)}</span>`:''}</dd></dl>
+    <button class="mmore" data-mmore>ดูรายละเอียด<svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>`;
+  m.hidden=false;
+  const W=innerWidth,H=innerHeight,w=m.offsetWidth,h=m.offsetHeight;
+  let x=(e?e.clientX:W/2)+16, y=(e?e.clientY:H/2)-h/2;
+  if(x+w>W-12) x=(e?e.clientX:W/2)-w-16;
+  m.style.left=Math.max(12,x)+'px'; m.style.top=Math.max(88,Math.min(y,H-h-12))+'px';
+  $('[data-mclose]',m).onclick=hideMini;
+  $('[data-mmore]',m).onclick=()=>{hideMini(true);selectRoll(r,{fly:true});};
+  $('#tabs [data-tab="detail"]').disabled=false; $('#tabDetCnt').textContent=r.id;
+}
+function hideMini(keep){const m=$('#mini');if(m)m.hidden=true;miniRoll=null;}
+function hideTip(){const t=$('#tip');if(t)t.hidden=true;}
+function hoverTip(r,e){if(miniRoll)return;const t=$('#tip');if(!r){t.hidden=true;return;}const v=ST.roll(r.id);t.hidden=false;t.style.left=e.clientX+'px';t.style.top=e.clientY+'px';t.innerHTML=`<b class="mono">${esc(r.id)}</b> · Zone ${r.z.id} · ${v.level?'L'+v.level+' '+LV[v.level]:'ยังไม่ตรวจ'}`;}
 
 /* legend = quick severity filter on the 3D */
+function applyColorMode(){SC.setColorSource(r=>ST.level(r.id),matches,ui.colorBy==='size'?(r=>sizeOf(r.z).color):null);}
 function renderLegend(){
+  const mode=`<span class="lmode" role="group" aria-label="สีในผัง"><button data-mode="sev" aria-pressed="${ui.colorBy==='sev'}">ระดับ</button><button data-mode="size" aria-pressed="${ui.colorBy==='size'}">ขนาด</button></span>`;
+  if(ui.colorBy==='size'){ $('#legend').innerHTML=mode+SIZES.map(c=>`<button data-sz="${c.id}" aria-pressed="${ui.sizeF.has(c.id)}" title="Ø${c.dEnd}/${c.dMid} × ${c.len} mm · โซน ${c.zones.map(z=>z.id).join(', ')}"><span class="sw" style="--c:${c.color}"></span>Ø${c.dEnd}/${c.dMid}</button>`).join(''); return; }
   const a=ST.counts(ui.f.scope==='zone'&&ui.zone?ui.zone.id:null);
-  $('#legend').innerHTML=[1,2,3,4,5].map(k=>`<button data-lv="${k}" aria-pressed="${ui.f.levels.has(k)}" title="Level ${k} · ${LV[k]}"><span class="sw" style="--c:var(--l${k})"></span>${a[k]}</button>`).join('')+`<button data-lv="0" aria-pressed="${ui.f.ni}" title="ยังไม่ตรวจ"><span class="sw ni"></span>${a[0]}</button>`;
+  $('#legend').innerHTML=mode+[1,2,3,4,5].map(k=>`<button data-lv="${k}" aria-pressed="${ui.f.levels.has(k)}" title="Level ${k} · ${LV[k]}"><span class="sw" style="--c:var(--l${k})"></span>${a[k]}</button>`).join('')+`<button data-lv="0" aria-pressed="${ui.f.ni}" title="ยังไม่ตรวจ"><span class="sw ni"></span>${a[0]}</button>`;
 }
-$('#legend').addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(!b)return;toggleLevel(+b.dataset.lv);});
+$('#legend').addEventListener('click',e=>{const m=e.target.closest('[data-mode]');if(m){setColorBy(m.dataset.mode);return;}const sz=e.target.closest('[data-sz]');if(sz){toggleSize(sz.dataset.sz);return;}const b=e.target.closest('[data-lv]');if(!b)return;toggleLevel(+b.dataset.lv);});
+function setColorBy(m){ui.colorBy=m;if(m==='sev')ui.sizeF.clear();renderLegend();filtersChanged();if(ui.tab==='zones')renderZones();}
+function toggleSize(id,only){if(only){ui.sizeF.clear();ui.sizeF.add(id);}else ui.sizeF.has(id)?ui.sizeF.delete(id):ui.sizeF.add(id);ui.pg=0;renderLegend();filtersChanged();}
 function toggleLevel(k){if(k===0)ui.f.ni=!ui.f.ni;else ui.f.levels.has(k)?ui.f.levels.delete(k):ui.f.levels.add(k);ui.pg=0;filtersChanged();if(ui.tab!=='rolls')setTab('rolls');}
-function filtersChanged(){SC.ready&&SC.refreshColors();renderLegend();if(ui.tab==='rolls')renderRolls();}
+function filtersChanged(){SC.ready&&applyColorMode();renderLegend();if(ui.tab==='rolls')renderRolls();}
 
 $('#camctl').addEventListener('click',e=>{const b=e.target.closest('[data-cam]');if(!b||!SC.ready)return;const k=b.dataset.cam;
   if(k==='fit')SC.fitAll(); if(k==='reset')SC.reset(); if(k==='in')SC.zoom(1); if(k==='out')SC.zoom(-1);
@@ -185,8 +220,11 @@ function sbar(a){const T=a.reduce((s,x)=>s+x,0)||1;return `<div class="sbar" rol
 function lvrow(a){const T=a.reduce((x,y)=>x+y,0);if(T&&a[0]===T)return `<div class="lvnone">ยังไม่ตรวจ <b class="mono">${T}</b> ลูก</div>`;return `<div class="lvrow">${[1,2,3,4,5].map(k=>`<span><em>L${k}</em><b class="${a[k]?'':'z'}">${a[k]}</b></span>`).join('')}<span><em>ยังไม่ตรวจ</em><b class="${a[0]?'':'z'}">${a[0]}</b></span></div>`;}
 function renderZones(){
   const all=ST.counts();
-  $('#sheetContent').innerHTML=`<div class="tabpane"><div class="zones">${ZONES.map(z=>{const a=ST.counts(z.id);return `<button class="zc" data-z="${z.id}" aria-pressed="${ui.zone===z}"><div class="t"><span class="ztag">${z.id}</span><span class="nm">${esc(z.name)}<small><b>${z.count}</b> ลูก · rolls</small></span></div>${sbar(a)}${lvrow(a)}</button>`;}).join('')}</div>
+  $('#sheetContent').innerHTML=`<div class="tabpane"><div class="zones">${ZONES.map(z=>{const a=ST.counts(z.id);return `<button class="zc" data-z="${z.id}" aria-pressed="${ui.zone===z}"><div class="t"><span class="ztag">${z.id}</span><span class="nm">${esc(z.name)}<small><b>${z.count}</b> ลูก · <span class="szchip" style="--c:${sizeOf(z).color}">Ø${Math.round(z.dEnd*1000)}/${Math.round(z.dMid*1000)}</span></small></span></div>${sbar(a)}${lvrow(a)}</button>`;}).join('')}</div>
   <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap;font-size:13px;color:var(--fg2)"><span>ทั้งไลน์ <b class="mono" style="color:var(--fg)">${ROLLS.length}</b> ลูก · L1 STOP <b class="mono" style="color:var(--l1)">${all[1]}</b> · L2 NG <b class="mono" style="color:var(--l2)">${all[2]}</b> · L3 NG <b class="mono" style="color:var(--l3)">${all[3]}</b> · ยังไม่ตรวจ <b class="mono" style="color:var(--fg)">${all[0]}</b></span><button class="btn sm" data-allrolls>ดูลูกทั้งไลน์</button></div></div>`;
+  $('#sheetContent .tabpane').insertAdjacentHTML('beforeend',`<section class="sizes"><h3><span class="bi row"><span class="th">ขนาดลูกกลิ้งที่ใช้</span><span class="en">Roll sizes · ${SIZES.length} แบบ</span></span><span class="sevname">โซนในแถวเดียวกันใช้ลูกขนาดเดียวกัน</span></h3>
+    <div class="sztbl">${SIZES.map(c=>`<button class="szrow ${ui.colorBy==='size'&&ui.sizeF.has(c.id)?'on':''}" data-size="${c.id}" style="--c:${c.color}"><span class="szdot"></span><span class="szdim mono"><span class="nw">Ø${c.dEnd} <i>/</i> ${c.dMid} <i>×</i> ${c.len}</span><small>mm · ปลาย / กลาง × ยาว</small></span><span class="sztype">${esc(c.type)}</span><span class="szz">${c.zones.map(z=>`<span class="ztag sm">${z.id}</span>`).join('')}</span><span class="szn mono">${c.count}<small>ลูก</small></span></button>`).join('')}</div></section>`);
+  $$('#sheetContent .szrow').forEach(b=>b.onclick=()=>{if(ui.colorBy!=='size')ui.colorBy='size';const id=b.dataset.size;const only=!(ui.sizeF.size===1&&ui.sizeF.has(id));ui.sizeF.clear();if(only)ui.sizeF.add(id);renderLegend();filtersChanged();renderZones();if(only&&SC.ready)SC.fitAll();});
   $$('#sheetContent .zc').forEach(b=>b.onclick=()=>selectZone(zoneOf(b.dataset.z)));
   $('#sheetContent [data-allrolls]').onclick=()=>{ui.zone=null;ui.f.scope='all';ui.pg=0;SC.ready&&SC.fitAll();renderLegend();setTab('rolls');};
 }
@@ -555,6 +593,7 @@ let start='layout'; if(!location.hash){try{const p=localStorage.getItem('trm.pag
 route(); renderSheet(); applySheet();
 addEventListener('keydown',e=>{if(ui.page!=='layout'||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;
   if(e.key==='/'){e.preventDefault();findq.focus();}
+  if(e.key==='Escape'&&!$('#mini').hidden){hideMini();return;}
   if(e.key==='Escape'&&ui.sel){ui.sel=null;SC.ready&&SC.select(null);setTab('rolls');}
   if(ui.sel&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){const n=ROLLS[ui.sel.i+(e.key==='ArrowRight'?1:-1)];if(n)selectRoll(n,{fly:true});}});
 /* ---------- operator of this shift (nav chip) ---------- */

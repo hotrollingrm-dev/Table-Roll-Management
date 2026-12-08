@@ -11,7 +11,7 @@ window.TRM_SCENE=(function(){
   let selMesh,hovMesh,selRing;
   let sel=null,hov=null;
   let fly=null, viewOff=0, viewOffT=0;
-  const H={onPick:null,onHover:null};
+  const H={onPick:null,onHover:null,onCam:null};
 
   function themeMats(){
     scene.background=null; // ambient page ground shows through (HRM house style)
@@ -126,7 +126,7 @@ window.TRM_SCENE=(function(){
     ctl=new THREE.OrbitControls(cam,renderer.domElement);
     ctl.enableDamping=true; ctl.dampingFactor=.08; ctl.maxPolarAngle=Math.PI*.495; ctl.minDistance=2.5; ctl.maxDistance=330; ctl.screenSpacePanning=true;
     ctl.addEventListener('change',()=>needs=true);
-    ctl.addEventListener('start',()=>{fly=null;});
+    ctl.addEventListener('start',()=>{fly=null;H.onCam&&H.onCam();});
 
     renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.05;
     scene.environment=studioEnv();
@@ -261,7 +261,7 @@ window.TRM_SCENE=(function(){
     renderer.domElement.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=pick(e);if(r!==hov){setHover(r);H.onHover&&H.onHover(r,e);} else if(r&&H.onHover) H.onHover(r,e);});
     renderer.domElement.addEventListener('pointerleave',()=>{setHover(null);H.onHover&&H.onHover(null);});
     renderer.domElement.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY};});
-    renderer.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down.x,e.clientY-down.y)>6)return;const r=pick(e);if(r&&H.onPick)H.onPick(r);});
+    renderer.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down.x,e.clientY-down.y)>6)return;const r=pick(e);if(H.onPick)H.onPick(r,e);});
 
     new ResizeObserver(resize).observe(stage); resize();
     cam.position.copy(heroPos()); ctl.target.copy(heroTarget()); ctl.update();
@@ -274,11 +274,13 @@ window.TRM_SCENE=(function(){
 
   /* ---------- colours ---------- */
   let levelOf=()=>0, matchOf=()=>true;
-  function setColorSource(levelFn,matchFn){levelOf=levelFn;matchOf=matchFn||(()=>true);refreshColors();}
+  let colorOf=null; /* optional: r -> css colour string (used by the size view) */
+  function setColorSource(levelFn,matchFn,colorFn){levelOf=levelFn;matchOf=matchFn||(()=>true);colorOf=colorFn||null;refreshColors();}
   function refreshColors(){
     ROLLS.forEach(r=>{const lv=levelOf(r), m=matchOf(r);
-      const c=lv?SEV[lv]:SEV.ni; r.tcol.copy(c); if(!m) r.tcol.lerp(SEV.dim,.78);
-      r.lbl.element.style.setProperty('--c',lv?css('--l'+lv):'transparent');
+      const cc=colorOf?colorOf(r):null;
+      const c=cc?lin(cc):(lv?SEV[lv]:SEV.ni); r.tcol.copy(c); if(!m) r.tcol.lerp(SEV.dim,.78);
+      r.lbl.element.style.setProperty('--c',cc||(lv?css('--l'+lv):'transparent'));
       r.lbl.element.style.opacity=m?'':'0.35';
     });
     colorsDirty=true; needs=true;
@@ -309,6 +311,7 @@ window.TRM_SCENE=(function(){
   function fitAll(){const d=(LEN*0.5)/Math.tan(THREE.MathUtils.degToRad(cam.fov/2))/aspect();flyTo(new THREE.Vector3(6,0,0),new THREE.Vector3(6-d*0.18,d*0.45,d*0.62));}
   function reset(){flyTo(heroTarget(),heroPos());}
   function focusZone(z){const Lz=Math.max(z.x1-z.x0,8),c=new THREE.Vector3((z.x0+z.x1)/2,TOP,0);const d=(Lz*0.62+6)/Math.min(1,aspect()/1.2);flyTo(c,c.clone().add(new THREE.Vector3(-d*0.3,d*0.5,d*0.72)));}
+  function project(r){const v=new THREE.Vector3(r.x,r.y,0).project(cam);const b=renderer.domElement.getBoundingClientRect();return {x:b.left+(v.x+1)/2*b.width,y:b.top+(1-v.y)/2*b.height,on:v.z<1};}
   function focusRoll(r){const c=new THREE.Vector3(r.x,TOP,0);const k=aspect()<0.8?1.6:1;flyTo(c,c.clone().add(new THREE.Vector3(-3.0*k,3.4*k,5.8*k)));}
   function zoom(dir){const v=cam.position.clone().sub(ctl.target);v.multiplyScalar(dir>0?0.72:1.38);const l=v.length();if(l<ctl.minDistance||l>ctl.maxDistance)return;flyTo(ctl.target.clone(),ctl.target.clone().add(v),420);}
   function setSheetOffset(px){viewOffT=px/2;needs=true;}
@@ -331,7 +334,7 @@ window.TRM_SCENE=(function(){
     renderer.render(scene,cam); lr.render(scene,cam);
   }
 
-  return {init,select,setHover,setColorSource,refreshColors,focusRoll,focusZone,fitAll,reset,zoom,setSheetOffset,themeMats,
+  return {init,project,select,setHover,setColorSource,refreshColors,focusRoll,focusZone,fitAll,reset,zoom,setSheetOffset,themeMats,
     setLabels(v){labelsOn=v;stage.classList.toggle('labels-off',!v);needs=true;},
     setMotors(v){groups.motors.visible=v;needs=true;},
     pause(){running=false;}, resume(){running=true;needs=true;resize();},
