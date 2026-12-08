@@ -592,6 +592,11 @@ function pConfig(){
     <button class="btn" id="cfgCopy">คัดลอกข้อมูลเป็น JSON (สำรอง)</button>
     <textarea id="cfgJson" class="inpnum" style="width:100%;height:120px;text-align:left;font-size:11px;padding:8px" hidden readonly></textarea>
    </div></div></div>
+   <section class="card"><h2><span class="bi row"><span class="th">โลโก้บริษัท</span><span class="en">ใช้บนหัวรายงานและเมนู</span></span></h2>
+    <div class="logobox"><div class="logoprev" id="logoPrev">${(()=>{let l='';try{l=localStorage.getItem('trm.logo')||'';}catch(e){}return l?`<img src="${l}" alt="โลโก้">`:'<span class="sevname">ยังไม่มีโลโก้</span>';})()}</div>
+     <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-start"><label class="btn tonal" for="logoFile" style="cursor:pointer">เลือกไฟล์โลโก้ (PNG / SVG / JPG)</label><input id="logoFile" type="file" accept="image/png,image/svg+xml,image/jpeg,image/webp" hidden><button class="btn sm" id="logoDel">ลบโลโก้</button><span class="err" id="logoErr" hidden></span>
+     <span class="sevname" style="white-space:normal">แนะนำไฟล์พื้นโปร่ง ขนาดไม่เกิน 300 KB · เก็บในเบราว์เซอร์เครื่องนี้ ไม่อยู่ในโค้ดหรือ GitHub</span></div></div>
+   </section>
    <section class="card"><h2><span class="bi row"><span class="th">พนักงาน</span><span class="en">${SF.people.length} คน · เก็บในเบราว์เซอร์เครื่องนี้เท่านั้น</span></span></h2>
     ${SF.TEAMS.map(t=>{const ps=SF.people.filter(p=>p.team===t);return `<div class="team"><h3>ทีม ${t} <span class="sevname">${ps.length} คน</span></h3>${ps.length?`<div class="grows">${ps.map(p=>`<div class="grow srow"><span class="id">${esc(p.code)}</span><span class="cell"><b>${esc(SF.displayName(p.code))}</b></span><span class="cell sevname">${esc(p.position)}</span><button class="linkbtn" data-delstaff="${esc(p.code)}">ลบ</button></div>`).join('')}</div>`:'<div class="none">ยังไม่มีรายชื่อ</div>'}</div>`;}).join('')}
     ${SF.people.filter(p=>!SF.TEAMS.includes(p.team)).length?`<div class="team"><h3>ไม่ระบุทีม</h3><div class="grows">${SF.people.filter(p=>!SF.TEAMS.includes(p.team)).map(p=>`<div class="grow srow"><span class="id">${esc(p.code)}</span><span class="cell"><b>${esc(SF.displayName(p.code))}</b></span><span class="cell sevname">${esc(p.position)}</span><button class="linkbtn" data-delstaff="${esc(p.code)}">ลบ</button></div>`).join('')}</div></div>`:''}
@@ -607,6 +612,10 @@ function pConfig(){
    <div class="card"><h2>ตำแหน่งลูกกลิ้ง</h2><p class="sevname" style="margin:0">ตำแหน่ง ${ROLLS.length} ลูกมาจากแบบ GA (${ZONES.map(z=>z.id+' '+z.count).join(' · ')}) อยู่ในไฟล์ <span class="mono">js/layout-data.js</span> และไม่เปลี่ยนตามข้อมูลการตรวจ</p></div>`);
 }
 pConfig.wire=el=>{
+  const lf=$('#logoFile',el), le=$('#logoErr',el);
+  lf.onchange=()=>{const f=lf.files[0];if(!f)return;if(f.size>300*1024){le.hidden=false;le.textContent='ไฟล์ใหญ่เกิน 300 KB ลองย่อขนาดภาพก่อน';return;}
+    const rd=new FileReader();rd.onload=()=>{try{localStorage.setItem('trm.logo',rd.result);}catch(e){le.hidden=false;le.textContent='บันทึกโลโก้ไม่ได้ พื้นที่เก็บในเบราว์เซอร์เต็ม';return;}renderBrand();renderPage('config');toast('บันทึกโลโก้แล้ว','ใช้บนหัวรายงานและเมนู','ok');};rd.readAsDataURL(f);};
+  $('#logoDel',el).onclick=()=>{try{localStorage.removeItem('trm.logo');}catch(e){}renderBrand();renderPage('config');};
   const ta=$('#staffPaste',el), prev=$('#staffPrev',el);
   ta.oninput=()=>{const {people,bad}=SF.parse(ta.value);prev.innerHTML=people.length?`จะเพิ่ม ${people.length} คน: ${people.slice(0,6).map(p=>esc(p.code)+' '+esc(p.name.replace(/^(นาย|นางสาว|นาง)\s*/,'').split(/\s+/)[0])).join(', ')}${people.length>6?' …':''}${bad.length?` · อ่านไม่ได้บรรทัด ${bad.join(', ')}`:''}`:'วางรายชื่อแล้วจะเห็นตัวอย่างก่อนบันทึก';};
   $('#staffForm',el).onsubmit=e=>{e.preventDefault();const {people,bad}=SF.parse(ta.value);const er=$('#staffErr',el);
@@ -622,7 +631,8 @@ pConfig.wire=el=>{
 
 /* ---------------- boot ---------------- */
 $('#demoBadge').hidden=!ST.demo;
-$('#brandTile').innerHTML=tile('roll',40);
+function renderBrand(){let l='';try{l=localStorage.getItem('trm.logo')||'';}catch(e){}$('#brandTile').innerHTML=l?`<img class="brandlogo" src="${l}" alt="UACJ">`:tile('roll',40);}
+renderBrand();
 renderLegend();
 let start='layout'; if(!location.hash){try{const p=localStorage.getItem('trm.page');if(PAGES.includes(p))start=p;}catch(e){} history.replaceState(null,'','#'+start);}
 route(); renderSheet(); applySheet();
