@@ -13,11 +13,11 @@ function pEntry(){
   const ng=list.filter(r=>E.draft[r.id]&&E.draft[r.id]<=3).length, stop=list.filter(r=>E.draft[r.id]===1).length;
   const opC=SF.operator;
   const zoneTabs=ZONES.map(z=>{const n=ROLLS.filter(r=>r.z===z&&E.draft[r.id]).length;return `<button class="qzone" data-qz="${z.id}" aria-pressed="${z.id===E.zone}"><span class="ztag sm">${z.id}</span><span class="qzn">${n?`<b>${n}</b>/`:''}${z.count}</span></button>`;}).join('');
-  const rows=list.map((r,i)=>{const v=ST.roll(r.id),cur=E.draft[r.id]||0;return `<div class="qrow ${cur?'set':''} ${i===E.row?'focus':''}" data-qi="${i}" data-id="${esc(r.id)}" tabindex="-1">
+  const rows=list.map((r,i)=>{const v=ST.roll(r.id),cur=E.draft[r.id]||0;return `<div class="qrow ${cur?'set':''} ${i===E.row?'focus':''}" style="${cur?`--c:var(--l${cur})`:''}" data-qi="${i}" data-id="${esc(r.id)}" tabindex="-1">
     <span class="qno mono">${i+1}</span><span class="qid"><b class="mono">${esc(r.id)}</b><span class="mono sevname">${esc(v.code)}</span></span>
     <span class="qlast">${sevBadge(v.level)}<span class="sevname">${v.lastInsp?fmtDate(v.lastInsp.date):'—'}</span></span>
     <span class="qpick" role="radiogroup" aria-label="ระดับ ${esc(r.id)}">${[1,2,3,4,5].map(k=>`<button type="button" data-ql="${k}" aria-checked="${cur===k}" style="--c:var(--l${k})">${k}</button>`).join('')}</span>
-    <input class="qnote" data-qn="${esc(r.id)}" value="${esc(E.notes[r.id]||'')}" placeholder="หมายเหตุ" aria-label="หมายเหตุ ${esc(r.id)}">
+    <input class="qnote" data-qn="${esc(r.id)}" value="${esc(E.notes[r.id]||'')}" placeholder="${i===E.row?'หมายเหตุ':''}" aria-label="หมายเหตุ ${esc(r.id)}">
   </div>`;}).join('');
   return X.pageShell(['ลงผลตรวจรายโซน','Quick entry'],'กดเลข 1–5 แล้วระบบเลื่อนไปลูกถัดไปเอง · ↑ ↓ เลื่อนแถว · 0 หรือ Backspace ล้าง · Ctrl+Enter บันทึก',
   `<div class="qbar glass"><div class="qzones" role="tablist" aria-label="โซน">${zoneTabs}</div>
@@ -36,7 +36,7 @@ function pEntry(){
 }
 function setLevel(i,k){const r=entryRolls()[i];if(!r)return;if(k)E.draft[r.id]=k;else delete E.draft[r.id];E.row=Math.min(i+(k?1:0),entryRolls().length-1);rerenderEntry(true);}
 function rerenderEntry(keepScroll){const el=$('.page[data-page="entry"]');const sc=el.scrollTop;const nf=document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.qn;el.innerHTML=pEntry();wireEntry(el);if(keepScroll)el.scrollTop=sc;focusRow(!nf);}
-function focusRow(scroll){const row=$(`.qrow[data-qi="${E.row}"]`);if(!row)return;row.focus({preventScroll:true});if(scroll){const el=$('.page[data-page="entry"]'),b=row.getBoundingClientRect(),H=innerHeight;if(b.bottom>H-120||b.top<140)el.scrollBy({top:b.top-H/2,behavior:'smooth'});}}
+function focusRow(scroll){const row=$(`.qrow[data-qi="${E.row}"]`);if(!row)return;$$('.qnote').forEach(n=>n.placeholder='');const qn=$('.qnote',row);if(qn)qn.placeholder='หมายเหตุ';row.focus({preventScroll:true});if(scroll){const el=$('.page[data-page="entry"]'),b=row.getBoundingClientRect(),H=innerHeight;if(b.bottom>H-120||b.top<140)el.scrollBy({top:b.top-H/2,behavior:'smooth'});}}
 function saveEntry(){
   const by=SF.operator; if(!by){openOpFromEntry();return;}
   const list=entryRolls().filter(r=>E.draft[r.id]).map(r=>({pos:r.id,level:E.draft[r.id],date:E.date,by,note:E.notes[r.id]||''}));
@@ -87,7 +87,7 @@ function buildReport(){
     const zoneRows=ZONES.map(z=>{const rs=ROLLS.filter(r=>r.z===z);const c=[0,0,0,0,0,0];rs.forEach(r=>{const l=latestInMonth[r.id];if(l)c[l]++;});const cur=ST.counts(z.id);
       return [z.id,z.name,z.count,rs.filter(r=>latestInMonth[r.id]).length,c[1],c[2],c[3],c[4],c[5],cur[1]+cur[2]+cur[3]];});
     const tot=zoneRows.reduce((a,r)=>a.map((v,i)=>i<2?v:v+r[i]),['รวม','',0,0,0,0,0,0,0,0]);
-    return {kindLabel:'สรุปรายเดือน · Monthly summary',title:`รายงานสรุปประจำเดือน ${fmtMonth(m)}`,file:`TableRoll_Monthly_${m}`,meta,kpis:[['ตรวจในเดือน',insp.length,'ครั้ง'],['ลูกที่ตรวจ',Object.keys(latestInMonth).length,'/ '+ROLLS.length],['แจ้งเสียหาย',dmg.length,'รายการ'],['เปลี่ยนลูก',rep.length,'ลูก']],
+    return {kindLabel:'สรุปรายเดือน · Monthly summary',title:`รายงานสรุปประจำเดือน ${fmtMonth(m)}`,file:`TableRoll_Monthly_${m}`,docNo:`TR-M-${m.slice(2).replace('-','')}`,meta,kpis:[['ตรวจในเดือน',insp.length,'ครั้ง'],['ลูกที่ตรวจ',Object.keys(latestInMonth).length,'/ '+ROLLS.length],['แจ้งเสียหาย',dmg.length,'รายการ'],['เปลี่ยนลูก',rep.length,'ลูก']],
       sections:[
         {title:'สรุปรายโซน (ระดับล่าสุดที่ตรวจในเดือน)',columns:['โซน','ชื่อโซน','จำนวนลูก','ตรวจแล้ว','L1','L2','L3','L4','L5','NG ปัจจุบัน'],rows:[...zoneRows,tot],num:[2,3,4,5,6,7,8,9],total:true},
         {title:'ลูกที่ผลตรวจ NG ในเดือน (ระดับ 1–3)',columns:['วันที่','ลูก','รหัส','โซน','ระดับ','กำหนดตามเกณฑ์','ผู้ตรวจ','หมายเหตุ'],rows:insp.filter(x=>x.level<=3).sort((a,b)=>a.level-b.level||(a.date<b.date?-1:1)).map(x=>{const r=ROLLS.find(q=>q.id===x.pos);return [dt(x.date),x.pos,ST.codeOf(x.pos),r.z.id,levelName(x.level),CRIT.levels[x.level].deadline,who(x.by)||'—',x.note||''];}),empty:'ไม่มีผลตรวจ NG ในเดือนนี้'},
@@ -98,7 +98,7 @@ function buildReport(){
   }
   if(RP.kind==='zone'){
     const z=zoneOf(RP.zone), c=sizeOf(z), rs=ROLLS.filter(r=>r.z===z), cnt=ST.counts(z.id);
-    return {kindLabel:'รายงานรายโซน · Zone status',title:`รายงานสถานะโซน ${z.id} · ${z.name}`,file:`TableRoll_Zone_${z.id}_${ST.today()}`,meta:[...meta,['ขนาดลูก',`Ø${c.dEnd} / ${c.dMid} × ${c.len} mm (${c.type})`],['มอเตอร์',z.motor.replace(/\n/g,' / ')],['แบบ GA',z.dwg]],
+    return {kindLabel:'รายงานรายโซน · Zone status',title:`รายงานสถานะโซน ${z.id} · ${z.name}`,file:`TableRoll_Zone_${z.id}_${ST.today()}`,docNo:`TR-Z-${z.id}-${ST.today().slice(2).replace(/-/g,'')}`,meta:[...meta,['ขนาดลูก',`Ø${c.dEnd} / ${c.dMid} × ${c.len} mm (${c.type})`],['มอเตอร์',z.motor.replace(/\n/g,' / ')],['แบบ GA',z.dwg]],
       kpis:[['จำนวนลูก',z.count,'ลูก'],['NG (L1–L3)',cnt[1]+cnt[2]+cnt[3],'ลูก'],['ปกติ (L4–L5)',cnt[4]+cnt[5],'ลูก'],['ยังไม่ตรวจ',cnt[0],'ลูก']],
       sections:[{title:'รายการลูกทั้งโซน',columns:['ลูก','รหัส','ระดับล่าสุด','ตรวจล่าสุด','ผู้ตรวจ','กำหนดตามเกณฑ์','แผนเปลี่ยน','Physical ID','Maker','ติดตั้ง','อายุ (วัน)'],
         rows:rs.map(r=>{const v=ST.roll(r.id);return [r.id,v.code,levelName(v.level),dt(v.lastInsp&&v.lastInsp.date),v.lastInsp?(who(v.lastInsp.by)||'—'):'—',v.due?dt(v.due):(v.level&&CRIT.levels[v.level].days!=null?CRIT.levels[v.level].deadline:'—'),v.plan?fmtPlan(v.plan):'—',v.phys||'—',v.maker||'—',dt(v.install),v.age??'—'];}),num:[10]}]};
@@ -110,7 +110,7 @@ function buildReport(){
   const firstRep=v.rep.length?v.rep[v.rep.length-1]:null;
   const makerRows=[[firstRep?'ก่อน '+dt(firstRep.date):dt(v.install),'ติดตั้งเดิม',firstRep?(firstRep.oldPhys||'—'):(v.phys||'—'),firstRep?(firstRep.oldMaker||'—'):(v.maker||'—'),firstRep?'':(v.makerSrc?'ข้อมูลจาก'+v.makerSrc:''),'—'],
     ...v.rep.slice().reverse().map(x=>[dt(x.date),'เปลี่ยนลูก',x.newPhys,x.newMaker||'—',x.reason||'',who(x.by)||'—'])];
-  return {kindLabel:'ประวัติรายลูก · Roll history card',title:`ประวัติลูก ${r.id} · ${v.code}`,file:`TableRoll_${r.id.replace('#','')}_${v.code}_${ST.today()}`,roll:r,
+  return {kindLabel:'ประวัติรายลูก · Roll history card',title:`ประวัติลูก ${r.id} · ${v.code}`,file:`TableRoll_${r.id.replace('#','')}_${v.code}_${ST.today()}`,docNo:`TR-R-${v.code}-${ST.today().slice(2).replace(/-/g,'')}`,roll:r,
     meta:[...meta,['โซน',`${z.id} · ${z.name}`],['ขนาด',`Ø${c.dEnd} / ${c.dMid} × ${c.len} mm`],['ประเภท',z.type],['มอเตอร์',`${kw(z)} kW · ${z.motor.replace(/\n/g,' / ')}`],['Pitch',z.pitchTxt],['แบบ GA',z.dwg]],
     kpis:[['ระดับล่าสุด',v.level?('L'+v.level):'—',cr?cr.verdict:'ยังไม่ตรวจ'],['Maker ปัจจุบัน',v.maker||'—',v.makerSrc||''],['อายุใช้งาน',v.age??'—',v.age!=null?'วัน':'ไม่ทราบวันติดตั้ง'],['แผนเปลี่ยน',v.plan?fmtPlan(v.plan):'—',v.plan&&v.plan.pair?'คู่ที่ '+v.plan.pair:'']],
     sections:[
@@ -134,7 +134,7 @@ function cell(v){
 }
 function reportHtml(R){
   if(R.empty) return `<div class="emptyst"><b>เลือกลูกที่ต้องการ</b>พิมพ์เลขลูก เช่น 152 หรือรหัสในแผน เช่น F36</div>`;
-  const logo=logoUrl(), docNo=`TR-${(R.file||'').replace(/^TableRoll_/,'').replace(/_/g,'-')}`;
+  const logo=logoUrl(), docNo=R.docNo||'TR';
   const metaMain=R.meta.filter(([k])=>!['สร้างเมื่อ','ผู้ออกรายงาน','เกณฑ์'].includes(k));
   const get=k=>(R.meta.find(m=>m[0]===k)||[])[1]||'—';
   return `<article class="rpaper">
@@ -145,7 +145,7 @@ function reportHtml(R){
     <div class="rptitle"><div><span class="rpkind">${esc(R.kindLabel||'รายงาน')}</span><h2>${esc(R.title)}</h2></div>${R.roll?`<div class="rpfig">${rollSvg(R.roll.z)}</div>`:''}</div>
     ${metaMain.length?`<dl class="rpspec">${metaMain.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`:''}
     ${R.kpis?`<div class="rpkpi">${R.kpis.map(([k,v,u])=>`<div><span>${esc(k)}</span><b>${esc(v)}</b><small>${esc(u||'')}</small></div>`).join('')}</div>`:''}
-    ${R.sections.map((s,si)=>`<section class="rps"><h3><span class="rpn">${String(si+1).padStart(2,'0')}</span>${esc(s.title)}<span class="rpc">${s.rows.length} รายการ</span></h3>${s.rows.length?`<div class="tblwrap"><table class="rpt"><thead><tr>${s.columns.map((c,i)=>`<th class="${(s.num||[]).includes(i)?'n':''}">${esc(c)}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r,ri)=>`<tr class="${s.total&&ri===s.rows.length-1?'tot':''}">${r.map((v,i)=>`<td class="${(s.num||[]).includes(i)?'n':''}">${cell(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:`<p class="rpe">${esc(s.empty||'ไม่มีข้อมูล')}</p>`}</section>`).join('')}
+    ${R.sections.map((s,si)=>`<section class="rps"><h3><span class="rpn">${String(si+1).padStart(2,'0')}</span>${esc(s.title)}<span class="rpc">${s.rows.length} รายการ</span></h3>${s.rows.length?`<div class="tblwrap"><table class="rpt"><thead><tr>${s.columns.map((c,i)=>`<th class="${(s.num||[]).includes(i)?'n':''}">${esc(c)}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r,ri)=>`<tr class="${s.total&&ri===s.rows.length-1?'tot':''}">${r.map((v,i)=>{const num=(s.num||[]).includes(i),z=num&&(v===0||v==='0');return `<td class="${num?'n':''}${z?' z':''}">${z?'–':cell(v)}</td>`;}).join('')}</tr>`).join('')}</tbody></table></div>`:`<p class="rpe">${esc(s.empty||'ไม่มีข้อมูล')}</p>`}</section>`).join('')}
     <section class="rpsign">${['จัดทำ','ตรวจสอบ','อนุมัติ'].map((t,i)=>`<div><span class="rpline"></span><b>${t}</b><span>${i===0&&get('ผู้ออกรายงาน')!=='—'?esc(get('ผู้ออกรายงาน')):'(..............................)'}</span><span>วันที่ ......../......../........</span></div>`).join('')}</section>
     <footer class="rpf"><span>${esc(COMPANY)} · Table Roll Management</span><span>${esc(CRIT.doc)} ${esc(CRIT.attachment)} Rev.${esc(CRIT.rev)}</span></footer>
   </article>`;

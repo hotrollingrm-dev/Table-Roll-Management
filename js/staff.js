@@ -38,7 +38,7 @@ window.TRM_STAFF=(function(){
     find(code){return S.people.find(p=>p.code===String(code))||null;},
     displayName,
     /* text shown in records: name if known, else the code as typed */
-    label(code){if(!code)return '';const n=displayName(code);return n||String(code);},
+    label(code){if(!code)return '';const n=displayName(code);return n||('รหัส '+code);},
     parse,
     addMany(list,team){list.forEach(p=>{const i=S.people.findIndex(x=>x.code===p.code);const rec={code:p.code,name:p.name,position:p.position||'',team:team||''};if(i>=0)S.people[i]=rec;else S.people.push(rec);});S.people.sort((a,b)=>(a.team||'Z').localeCompare(b.team||'Z')||a.code.localeCompare(b.code));save();},
     setTeam(code,team){const p=S.people.find(x=>x.code===code);if(p){p.team=team;save();}},

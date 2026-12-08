@@ -64,7 +64,7 @@ function route(){
   const h=(location.hash||'').replace('#','');
   const p=PAGES.includes(h)?h:'layout';
   if(p===ui.page) return;
-  ui.page=p;
+  ui.page=p; {const t=$('#toast');if(t)t.classList.remove('on');}
   $$('.navlinks a').forEach(a=>a.toggleAttribute('aria-current',false));
   const a=$(`.navlinks a[data-p="${p}"]`); a.setAttribute('aria-current','page'); moveInd(a);
   $$('.page').forEach(s=>s.classList.toggle('on',s.dataset.page===p));
@@ -644,7 +644,7 @@ addEventListener('keydown',e=>{if(ui.page!=='layout'||/INPUT|TEXTAREA|SELECT/.te
 /* ---------- operator of this shift (nav chip) ---------- */
 function renderOp(){
   const c=SF.operator, b=$('#opChip');
-  b.innerHTML=c?`${tile('ok',28)}<span class="bi"><span class="th">${esc(who(c))}</span><span class="en">ผู้บันทึกกะนี้ · ${esc(c)}</span></span>`:`${tile('idle',28)}<span class="bi"><span class="th">ใส่รหัสพนักงาน</span><span class="en">ผู้บันทึกกะนี้</span></span>`;
+  b.innerHTML=c?`${tile('ok',28)}<span class="bi"><span class="th">${esc(who(c))}</span><span class="en">${SF.displayName(c)?'ผู้บันทึกกะนี้ · '+esc(c):'ไม่พบในรายชื่อพนักงาน'}</span></span>`:`${tile('idle',28)}<span class="bi"><span class="th">ใส่รหัสพนักงาน</span><span class="en">ผู้บันทึกกะนี้</span></span>`;
   b.classList.toggle('none',!c);
 }
 function openOp(){
