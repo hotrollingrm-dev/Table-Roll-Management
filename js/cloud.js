@@ -1,11 +1,13 @@
-/* Supabase sync + access code.
+/* Supabase sync + sign-in with employee ID and password.
    Every record is one row in public.records (kind, id, data). The browser keeps its localStorage copy as a cache;
    after each local save the changed rows are pushed, and changes from other devices arrive via Realtime.
-   The access code is the password of one shared Supabase Auth user; it is never stored in this code. */
+   Accounts live in public.members (Supabase Auth email = <employee id>@<emailDomain>); only active members can read or write. */
 (function(){
 const CFG=window.TRM_CONFIG||{};
 const ST=window.TRM_STORE, SF=window.TRM_STAFF, X=window.__trmx;
-const ACCESS_EMAIL=CFG.accessEmail;
+const DOMAIN=CFG.emailDomain;
+const emailOf=code=>String(code||'').trim().toLowerCase()+'@'+DOMAIN;
+let me=null;   // {employee_code, display_name, role}
 const status={mode:'local',state:'idle',err:''};
 let sb=null, synced=new Map(), pushT=null, pulling=false, ready=false;
 
@@ -72,44 +74,73 @@ function renderChip(){
   c.innerHTML=`<i></i><span class="bi"><span class="th">${t[0]}</span><span class="en">${t[1]}</span></span>`;
 }
 
-/* ---------- access gate ---------- */
-function showGate(msg){
+/* ---------- sign-in ---------- */
+const NETERR='เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่';
+function showGate(msg,code){
   let g=document.getElementById('gate');
   if(!g){g=document.createElement('div');g.id='gate';g.className='gate';document.body.appendChild(g);}
-  g.innerHTML=`<form class="gatebox glass" id="gateForm"><div class="gh2"><span id="gateLogo"></span><div><b>Table Roll Management</b><span>UACJ (Thailand) · Hot Rolling Mill</span></div></div>
-    <label for="gateCode">รหัสเข้าใช้</label><input id="gateCode" type="password" inputmode="numeric" autocomplete="current-password" maxlength="32" required>
+  let last='';try{last=localStorage.getItem('trm.lastId')||'';}catch(e){}
+  g.innerHTML=`<form class="gatebox glass" id="gateForm" autocomplete="on"><div class="gh2"><span id="gateLogo"></span><div><b>Table Roll Management</b><span>UACJ (Thailand) · Hot Rolling Mill</span></div></div>
+    <label for="gateId">รหัสพนักงาน</label><input id="gateId" name="username" autocomplete="username" autocapitalize="off" spellcheck="false" inputmode="text" maxlength="20" value="${String(code??last).replace(/[^A-Za-z0-9_-]/g,'')}" required>
+    <label for="gatePw">รหัสผ่าน</label><div class="pwrow"><input id="gatePw" name="password" type="password" autocomplete="current-password" maxlength="72" required><button type="button" class="pweye" id="gateEye" aria-label="แสดงรหัสผ่าน" aria-pressed="false"><svg class="i" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
     <span class="err" id="gateErr" ${msg?'':'hidden'}>${msg||''}</span>
-    <button class="btn pri" id="gateGo">เข้าใช้งาน</button>
+    <button class="btn pri" id="gateGo">เข้าสู่ระบบ</button>
     <button type="button" class="btn" id="gateLocal" hidden>ใช้แบบออฟไลน์บนเครื่องนี้</button>
-    <span class="sevname">รหัสเดียวกันทุกเครื่อง · จำการเข้าใช้ไว้ในเครื่องนี้</span></form>`;
+    <span class="sevname">ลืมรหัสผ่าน ติดต่อผู้ดูแลระบบ (Admin) เพื่อตั้งรหัสใหม่</span></form>`;
   let l='';try{l=localStorage.getItem('trm.logo')||'';}catch(e){} document.getElementById('gateLogo').innerHTML=`<img src="${l||'icons/icon-192.png'}" alt="" style="${l?'':'height:52px;border-radius:14px'}">`;
-  g.hidden=false; const i=document.getElementById('gateCode'); setTimeout(()=>i.focus(),50);
-  if(msg&&/เชื่อมต่อ/.test(msg)) document.getElementById('gateLocal').hidden=false;
+  g.hidden=false;
+  const id=document.getElementById('gateId'), pw=document.getElementById('gatePw');
+  setTimeout(()=>(id.value?pw:id).focus(),50);
+  if(msg===NETERR) document.getElementById('gateLocal').hidden=false;
   document.getElementById('gateLocal').onclick=()=>{status.mode='local';g.hidden=true;renderChip();};
-  document.getElementById('gateForm').onsubmit=async e=>{e.preventDefault();const b=document.getElementById('gateGo');b.disabled=true;b.textContent='กำลังตรวจรหัส…';
-    try{const {error}=await sb.auth.signInWithPassword({email:ACCESS_EMAIL,password:i.value.trim()});
-      if(error){showGate(/fetch|network/i.test(error.message)?'เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่':'รหัสไม่ถูกต้อง');return;}
+  document.getElementById('gateEye').onclick=e=>{const on=pw.type==='password';pw.type=on?'text':'password';e.currentTarget.setAttribute('aria-pressed',on);};
+  document.getElementById('gateForm').onsubmit=async e=>{e.preventDefault();const b=document.getElementById('gateGo');b.disabled=true;b.textContent='กำลังเข้าสู่ระบบ…';
+    const code=id.value.trim();
+    try{const {error}=await sb.auth.signInWithPassword({email:emailOf(code),password:pw.value});
+      if(error){showGate(/fetch|network/i.test(error.message)?NETERR:'รหัสพนักงานหรือรหัสผ่านไม่ถูกต้อง',code);return;}
+      try{localStorage.setItem('trm.lastId',code);}catch(e){}
       g.hidden=true; await connected();
-    }catch(err){showGate('เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่');}};
+    }catch(err){showGate(NETERR,code);}};
+}
+async function loadMe(){
+  const {data:u}=await sb.auth.getUser(); const uid=u&&u.user&&u.user.id; if(!uid) return null;
+  const {data,error}=await sb.from('members').select('employee_code,display_name,role,active').eq('user_id',uid).maybeSingle();
+  if(error) throw error; return data;
 }
 async function connected(){
+  try{ me=await loadMe(); }catch(e){ setState('error',e.message||String(e)); return; }
+  if(!me||!me.active){ await sb.auth.signOut(); me=null; showGate('บัญชีนี้ถูกปิดใช้งาน หรือยังไม่ได้ลงทะเบียน ติดต่อผู้ดูแลระบบ'); return; }
   status.mode='cloud'; setState('saving'); await pull();
+  // the signed-in person is the recorder; make sure their name is on the staff list
+  if(!SF.find(me.employee_code)) SF.addMany([{code:me.employee_code,name:me.display_name||me.employee_code,position:me.role==='admin'?'Admin':''}],'');
+  SF.setOperator(me.employee_code);
   if(!ready){ready=true;
-    sb.channel('records').on('postgres_changes',{event:'*',schema:'public',table:'records'},()=>{clearTimeout(window.__trmPullT);window.__trmPullT=setTimeout(()=>{if(!pushT||status.state==='synced')pull();},800);}).subscribe();
+    sb.channel('records').on('postgres_changes',{event:'*',schema:'public',table:'records'},()=>{clearTimeout(window.__trmPullT);window.__trmPullT=setTimeout(()=>{if(status.state==='synced')pull();},800);}).subscribe();
     document.addEventListener('visibilitychange',()=>{if(!document.hidden&&status.mode==='cloud')pull();});
   }
+  window.dispatchEvent(new Event('trm-auth'));
 }
+/* admin: accounts (uses the existing admin_* functions; they check the admin role in the database) */
+async function members(){const {data,error}=await sb.from('members').select('employee_code,display_name,role,active,created_at').order('employee_code');if(error)throw error;return data;}
+async function rpc(fn,args){const {error}=await sb.rpc(fn,args);if(error)throw new Error(error.message);}
 
 /* ---------- boot ---------- */
 ST.onSave(schedulePush); SF.onSave(schedulePush);
-window.TRM_CLOUD={status,pull,logoChanged:schedulePush,signOut:async()=>{if(sb)await sb.auth.signOut();status.mode='local';showGate();}};
+window.TRM_CLOUD={status,pull,logoChanged:schedulePush,
+  get me(){return me;}, get isAdmin(){return !!(me&&me.role==='admin'&&status.mode==='cloud');},
+  members, createMember:(code,name,password,role)=>rpc('admin_create_member',{p_code:code,p_name:name,p_password:password,p_role:role}),
+  resetPassword:(code,password)=>rpc('admin_reset_password',{p_code:code,p_password:password}),
+  updateMember:(code,name,role,active)=>rpc('admin_update_member',{p_code:code,p_name:name,p_role:role,p_active:active}),
+  signOut:async()=>{clearTimeout(pushT);if(sb)await sb.auth.signOut();me=null;SF.setOperator(null);status.mode='local';renderChip();showGate();window.dispatchEvent(new Event('trm-auth'));}};
 renderChip();
-if(!CFG.url||!CFG.key||!ACCESS_EMAIL) return;     // no cloud configured: local mode
+if(!CFG.url||!CFG.key||!DOMAIN) return;             // no cloud configured: local mode
+if(location.protocol==='http:'&&!/^(localhost|127\.)/.test(location.hostname)) return;
+if(/claude|anthropic/.test(location.hostname)) return;  // preview inside claude.ai: offline demo only
 const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';
 s.onload=async()=>{
   sb=window.supabase.createClient(CFG.url,CFG.key,{auth:{persistSession:true,storageKey:'trm.auth'}});
   try{const {data}=await sb.auth.getSession(); if(data&&data.session) await connected(); else showGate();}
-  catch(e){showGate('เชื่อมต่อเซิร์ฟเวอร์ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่');}
+  catch(e){showGate(NETERR);}
 };
 s.onerror=()=>{status.mode='local';renderChip();};
 document.head.appendChild(s);

@@ -378,7 +378,8 @@ function lvPicker(sel){return `<div class="lvpick" role="radiogroup" aria-label=
 function lvGuide(k){const c=CRIT.levels[k];return `<div class="guide v${k}" style="--c:var(--l${k})"><div class="gh"><span class="vv">${c.verdict}</span><b>${esc(c.verdictTh)}</b><span class="sevname">${esc(c.deadline)}</span></div><div class="gcols"><div><h5>เกณฑ์ตรวจ</h5><ul>${c.criteria.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h5>การดำเนินการ</h5><ol>${c.actions.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div></div></div>`;}
 /* recorder: the operator set for this shift, or an employee-code field when nobody is set */
 function byField(){
-  const c=SF.operator;
+  const c=SF.operator, CL=window.TRM_CLOUD;
+  if(c&&CL&&CL.me&&CL.status.mode==='cloud') return `<div class="byline">ผู้บันทึก <b>${esc(who(c))}</b> <span class="mono sevname">${esc(c)}</span></div>`;
   if(c) return `<div class="byline">ผู้บันทึก <b>${esc(who(c))}</b> <span class="mono sevname">${esc(c)}</span><button type="button" class="linkbtn" data-opchange>เปลี่ยน</button></div>`;
   return `<div class="field"><label for="fby">รหัสพนักงานผู้บันทึก</label><div class="byin"><input id="fby" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="รหัส 6 หลัก"><span class="byname" id="fbyName"></span></div><span class="err" id="fbyErr" hidden>${SF.people.length?'ไม่พบรหัสนี้ในรายชื่อพนักงาน':'ใส่รหัสพนักงาน 4–8 หลัก'}</span>${SF.people.length?'':'<span class="sevname" style="white-space:normal">ยังไม่มีรายชื่อพนักงานในเครื่องนี้ เพิ่มได้ที่หน้าตั้งค่า</span>'}</div>`;
 }
@@ -592,6 +593,23 @@ function pConfig(){
     <button class="btn" id="cfgCopy">คัดลอกข้อมูลเป็น JSON (สำรอง)</button>
     <textarea id="cfgJson" class="inpnum" style="width:100%;height:120px;text-align:left;font-size:11px;padding:8px" hidden readonly></textarea>
    </div></div></div>
+   <section class="card"><h2><span class="bi row"><span class="th">ติดตั้งเป็นแอป</span><span class="en">ไอคอนบนหน้าจอ · เปิดเต็มจอ · ใช้ได้แม้สัญญาณไม่ดี</span></span>${isStandalone()?'<span class="status st-ok">ติดตั้งแล้ว</span>':''}</h2>
+    ${installEvt&&!isStandalone()?'<button class="btn pri" id="installBtn" style="margin-bottom:12px">ติดตั้งแอปบนเครื่องนี้</button>':''}
+    <div class="install">
+     <div><b>iPad / iPhone</b><span>เปิดใน Safari → ปุ่มแชร์ → “เพิ่มไปยังหน้าจอโฮม”</span></div>
+     <div><b>แท็บเล็ต Android</b><span>เปิดใน Chrome → เมนู ⋮ → “ติดตั้งแอป”</span></div>
+     <div><b>คอมพิวเตอร์ Windows</b><span>ดาวน์โหลด <a href="${APP_URL}/windows/Install-Shortcut.bat" download>Install-Shortcut.bat</a> แล้วดับเบิลคลิก จะได้ไอคอน Table Roll บนเดสก์ท็อป หรือใช้ <a href="${APP_URL}/windows/TableRoll.bat" download>TableRoll.bat</a> เปิดโปรแกรมโดยตรง</span></div>
+    </div>
+    <p class="sevname" style="margin:12px 0 0;white-space:normal">ที่อยู่แอป <span class="mono">${APP_URL.replace('https://','')}</span></p>
+   </section>
+   ${window.TRM_CLOUD&&TRM_CLOUD.isAdmin?`<section class="card" id="usersCard"><h2><span class="bi row"><span class="th">ผู้ใช้งาน</span><span class="en">บัญชีเข้าสู่ระบบ · รหัสพนักงาน + รหัสผ่าน</span></span></h2>
+    <div class="grows" id="userList"><div class="none">กำลังโหลดรายชื่อผู้ใช้…</div></div>
+    <form id="userForm" class="form" style="box-shadow:inset 0 0 0 2px var(--line);margin-top:16px"><h4><span>เพิ่มผู้ใช้</span></h4>
+     <div class="frow"><div class="field"><label for="nuCode">รหัสพนักงาน</label><input id="nuCode" autocomplete="off" autocapitalize="off" maxlength="20" required></div><div class="field"><label for="nuName">ชื่อ-นามสกุล</label><input id="nuName" autocomplete="off" required></div></div>
+     <div class="frow"><div class="field"><label for="nuPw">รหัสผ่านเริ่มต้น</label><input id="nuPw" type="text" autocomplete="new-password" minlength="6" required></div><div class="field"><label for="nuRole">สิทธิ์</label><select id="nuRole"><option value="member">ผู้ใช้งาน</option><option value="admin">ผู้ดูแลระบบ</option></select></div></div>
+     <div class="field"><label for="nuTeam">ทีม (สำหรับรายชื่อพนักงาน)</label><select id="nuTeam">${SF.TEAMS.map(t=>`<option value="${t}">ทีม ${t}</option>`).join('')}<option value="">ไม่ระบุทีม</option></select></div>
+     <span class="err" id="nuErr" hidden></span><div class="fbtns"><button class="btn pri">เพิ่มผู้ใช้</button></div></form>
+   </section>`:''}
    <section class="card"><h2><span class="bi row"><span class="th">โลโก้บริษัท</span><span class="en">ใช้บนหัวรายงานและเมนู</span></span></h2>
     <div class="logobox"><div class="logoprev" id="logoPrev">${(()=>{let l='';try{l=localStorage.getItem('trm.logo')||'';}catch(e){}return l?`<img src="${l}" alt="โลโก้">`:'<span class="sevname">ยังไม่มีโลโก้</span>';})()}</div>
      <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-start"><label class="btn tonal" for="logoFile" style="cursor:pointer">เลือกไฟล์โลโก้ (PNG / SVG / JPG)</label><input id="logoFile" type="file" accept="image/png,image/svg+xml,image/jpeg,image/webp" hidden><button class="btn sm" id="logoDel">ลบโลโก้</button><span class="err" id="logoErr" hidden></span>
@@ -612,6 +630,20 @@ function pConfig(){
    <div class="card"><h2>ตำแหน่งลูกกลิ้ง</h2><p class="sevname" style="margin:0">ตำแหน่ง ${ROLLS.length} ลูกมาจากแบบ GA (${ZONES.map(z=>z.id+' '+z.count).join(' · ')}) อยู่ในไฟล์ <span class="mono">js/layout-data.js</span> และไม่เปลี่ยนตามข้อมูลการตรวจ</p></div>`);
 }
 pConfig.wire=el=>{
+  const ib=$('#installBtn',el); if(ib) ib.onclick=async()=>{const e=installEvt;if(!e)return;e.prompt();try{await e.userChoice;}catch(_){}installEvt=null;renderPage('config');};
+  const CL=window.TRM_CLOUD, ul=$('#userList',el);
+  if(ul&&CL&&CL.isAdmin){
+    const draw=()=>CL.members().then(list=>{ul.innerHTML=list.map(m=>`<div class="grow urow2"><span class="id">${esc(m.employee_code)}</span><span class="cell"><b>${esc(m.display_name||'—')}</b></span><span class="cell"><span class="status ${m.active?'st-ok':'st-closed'}">${m.role==='admin'?'ผู้ดูแลระบบ':'ผู้ใช้งาน'}${m.active?'':' · ปิดใช้งาน'}</span></span><span class="cell" style="text-align:right;white-space:nowrap"><button class="linkbtn" data-rpw="${esc(m.employee_code)}">ตั้งรหัสผ่านใหม่</button>${m.employee_code===CL.me.employee_code?'':`<button class="linkbtn" data-act="${esc(m.employee_code)}" data-on="${m.active?1:0}" data-role="${m.role}" data-name="${esc(m.display_name||'')}">${m.active?'ปิดใช้งาน':'เปิดใช้งาน'}</button>`}</span></div>`).join('')||'<div class="none">ยังไม่มีผู้ใช้</div>';
+      $$('[data-rpw]',ul).forEach(b=>b.onclick=()=>{const code=b.dataset.rpw;const row=b.closest('.grow');if(row.querySelector('.rpw'))return;row.insertAdjacentHTML('afterend',`<form class="rpw byin" style="padding:8px 16px"><label class="sevname" for="rp-${esc(code)}">รหัสผ่านใหม่ของ ${esc(code)}</label><input id="rp-${esc(code)}" type="text" minlength="6" autocomplete="new-password" required style="width:200px;font-size:16px;letter-spacing:0"><button class="btn sm pri">บันทึก</button><span class="err" hidden></span></form>`);const f=row.nextElementSibling;f.querySelector('input').focus();f.onsubmit=async e=>{e.preventDefault();try{await CL.resetPassword(code,f.querySelector('input').value);toast('ตั้งรหัสผ่านใหม่ให้ '+code+' แล้ว','','ok');f.remove();}catch(err){const er=f.querySelector('.err');er.hidden=false;er.textContent=err.message;}};});
+      $$('[data-act]',ul).forEach(b=>b.onclick=async()=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent='ยืนยัน'+b.textContent;b.classList.add('danger');return;}try{await CL.updateMember(b.dataset.act,b.dataset.name,b.dataset.role,b.dataset.on!=='1');toast('อัปเดตผู้ใช้ '+b.dataset.act+' แล้ว','','ok');draw();}catch(err){toast('อัปเดตไม่สำเร็จ',err.message,'dmg');}});
+    }).catch(err=>{ul.innerHTML=`<div class="none">โหลดรายชื่อผู้ใช้ไม่ได้ · ${esc(err.message)}</div>`;});
+    draw();
+    $('#userForm',el).onsubmit=async e=>{e.preventDefault();const v=id=>$('#'+id,el).value.trim(),er=$('#nuErr',el);er.hidden=true;
+      try{await CL.createMember(v('nuCode'),v('nuName'),$('#nuPw',el).value,v('nuRole'));
+        SF.addMany([{code:v('nuCode').toUpperCase(),name:v('nuName'),position:v('nuRole')==='admin'?'Admin':''}],v('nuTeam'));
+        toast('เพิ่มผู้ใช้ '+v('nuCode')+' แล้ว','เข้าสู่ระบบด้วยรหัสพนักงานและรหัสผ่านเริ่มต้น','ok');$('#userForm',el).reset();draw();}
+      catch(err){er.hidden=false;er.textContent=err.message;}};
+  }
   const lf=$('#logoFile',el), le=$('#logoErr',el);
   lf.onchange=()=>{const f=lf.files[0];if(!f)return;if(f.size>300*1024){le.hidden=false;le.textContent='ไฟล์ใหญ่เกิน 300 KB ลองย่อขนาดภาพก่อน';return;}
     const rd=new FileReader();rd.onload=()=>{try{localStorage.setItem('trm.logo',rd.result);window.TRM_CLOUD&&TRM_CLOUD.logoChanged();}catch(e){le.hidden=false;le.textContent='บันทึกโลโก้ไม่ได้ พื้นที่เก็บในเบราว์เซอร์เต็ม';return;}renderBrand();renderPage('config');toast('บันทึกโลโก้แล้ว','ใช้บนหัวรายงานและเมนู','ok');};rd.readAsDataURL(f);};
@@ -629,6 +661,12 @@ pConfig.wire=el=>{
   $('#cfgCopy',el).onclick=()=>{const j=ST.exportJSON(),t=$('#cfgJson',el);navigator.clipboard&&navigator.clipboard.writeText(j).then(()=>toast('คัดลอก JSON แล้ว'),()=>{t.hidden=false;t.value=j;t.select();});if(!navigator.clipboard){t.hidden=false;t.value=j;t.select();}};
 };
 
+/* ---------------- install as app (PWA) ---------------- */
+let installEvt=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;if(ui.page==='config')renderPage('config');});
+addEventListener('appinstalled',()=>{installEvt=null;toast('ติดตั้งแอปแล้ว','เปิดได้จากไอคอน Table Roll','ok');});
+const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const APP_URL='https://table-roll-management.vercel.app';
 /* ---------------- boot ---------------- */
 $('#demoBadge').hidden=!ST.demo;
 function renderBrand(){let l='';try{l=localStorage.getItem('trm.logo')||'';}catch(e){}$('#brandTile').innerHTML=l?`<img class="brandlogo" src="${l}" alt="UACJ">`:'<img class="brandlogo appicon" src="icons/icon-192.png" alt="">';}
@@ -644,11 +682,18 @@ addEventListener('keydown',e=>{if(ui.page!=='layout'||/INPUT|TEXTAREA|SELECT/.te
 /* ---------- operator of this shift (nav chip) ---------- */
 function renderOp(){
   const c=SF.operator, b=$('#opChip');
+  const CL=window.TRM_CLOUD; if(CL&&CL.me&&CL.status.mode==='cloud'){b.innerHTML=`${tile('ok',28)}<span class="bi"><span class="th">${esc(who(CL.me.employee_code))}</span><span class="en">${CL.me.role==='admin'?'ผู้ดูแลระบบ':'ผู้ใช้งาน'} · ${esc(CL.me.employee_code)}</span></span>`;b.classList.remove('none');return;}
   b.innerHTML=c?`${tile('ok',28)}<span class="bi"><span class="th">${esc(who(c))}</span><span class="en">${SF.displayName(c)?'ผู้บันทึกกะนี้ · '+esc(c):'ไม่พบในรายชื่อพนักงาน'}</span></span>`:`${tile('idle',28)}<span class="bi"><span class="th">ใส่รหัสพนักงาน</span><span class="en">ผู้บันทึกกะนี้</span></span>`;
   b.classList.toggle('none',!c);
 }
 function openOp(){
   const p=$('#opPop'); p.hidden=!p.hidden; if(p.hidden) return;
+  const CL=window.TRM_CLOUD;
+  if(CL&&CL.me&&CL.status.mode==='cloud'){const m=CL.me;
+    p.innerHTML=`<div class="opform"><div class="th" style="font-size:17px">${esc(who(m.employee_code))}</div><span class="sevname">รหัส ${esc(m.employee_code)} · ${m.role==='admin'?'ผู้ดูแลระบบ':'ผู้ใช้งาน'}</span><span class="sevname" style="white-space:normal">ทุกบันทึกในเครื่องนี้ใช้ชื่อบัญชีนี้</span><div class="fbtns">${m.role==='admin'?'<button class="btn sm" id="opUsers">จัดการผู้ใช้</button>':''}<button class="btn sm danger" id="opSignOut">ออกจากระบบ</button></div></div>`;
+    $('#opSignOut').onclick=()=>{p.hidden=true;CL.signOut();};
+    const u=$('#opUsers'); if(u) u.onclick=()=>{p.hidden=true;go('config',()=>{const c=$('#usersCard');c&&c.scrollIntoView({behavior:'smooth',block:'start'});});};
+    return;}
   const c=SF.operator;
   p.innerHTML=`<form id="opForm" class="opform"><label for="opCode" class="th">รหัสพนักงานผู้บันทึกกะนี้</label><div class="byin"><input id="opCode" inputmode="numeric" autocomplete="off" maxlength="8" value="${esc(c||'')}" placeholder="รหัส 6 หลัก"><span class="byname" id="opName">${c?esc(who(c)):''}</span></div><span class="err" id="opErr" hidden>${SF.people.length?'ไม่พบรหัสนี้ในรายชื่อพนักงาน':'ใส่รหัสพนักงาน 4–8 หลัก'}</span><span class="sevname" style="white-space:normal">ใช้กับทุกบันทึกในเครื่องนี้ 12 ชั่วโมง หรือจนกว่าจะเปลี่ยน</span><div class="fbtns">${c?'<button type="button" class="btn sm" id="opOut">ออกจากกะ</button>':''}<button class="btn sm pri">ยืนยัน</button></div></form>`;
   const i=$('#opCode'); i.focus(); i.oninput=()=>{$('#opName').textContent=SF.displayName(i.value.trim())||'';$('#opErr').hidden=true;};
@@ -659,6 +704,7 @@ $('#opChip').onclick=openOp;
 document.addEventListener('pointerdown',e=>{const p=$('#opPop');if(!p.hidden&&!e.target.closest('#opPop,#opChip'))p.hidden=true;});
 SF.on(()=>{renderOp();if(ui.page==='layout'&&ui.tab==='detail')renderActionForm();else if(ui.page!=='layout')renderPage(ui.page);});
 renderOp();
+addEventListener('trm-auth',()=>{renderOp();if(ui.page==='config')renderPage('config');});
 window.__trm={ui,selectRoll,ROLLS};
 window.__trmx={renderBrand,$,$$,esc,ST,SF,CRIT,ZONES,ROLLS,LV,LVTH,sevBadge,fmtDate,fmtPlan,fmtMonth,TH_M,who,toast,sizeOf,rollSvg,tile,pageShell,normId,ui,renderPage,
   registerPage(name,fn){EXTRA[name]=fn;if(ui.page===name)renderPage(name);}};

@@ -727,8 +727,20 @@ body:has(.page.on .qfoot) .toast{bottom:calc(96px + env(safe-area-inset-bottom,0
 .gh2 b{display:block;font-size:18px}
 .gh2 span{font-size:13px;color:var(--fg-2)}
 .gatebox label{font-weight:600;font-size:15px}
-.gatebox input{height:60px;border-radius:var(--r-s);border:2px solid var(--line);background:var(--surface);padding:0 16px;font-family:var(--mono);font-size:24px;letter-spacing:4px;outline:none}
+.gatebox input{height:56px;border-radius:var(--r-s);border:2px solid var(--line);background:var(--surface);padding:0 56px 0 16px;font-family:var(--mono);font-size:20px;outline:none;color:var(--fg)}
 .gatebox input:focus{border-color:var(--primary)}
+.pwrow{position:relative}
+.pwrow input{width:100%}
+.pweye{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:var(--fg-2);display:grid;place-items:center}
+.pweye[aria-pressed="true"]{color:var(--primary)}
+.gatebox input#gateId,.gatebox input#gatePw{font-size:20px;letter-spacing:1px}
+.urow2{grid-template-columns:110px minmax(0,1.4fr) minmax(0,1fr) auto}
+.install{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.install>div{background:var(--surface-2);border-radius:var(--r-m);padding:12px 14px;display:flex;flex-direction:column;gap:4px;font-size:14px;white-space:normal}
+.install b{font-size:15px}
+.install span{color:var(--fg-2);white-space:normal}
+.install a{color:var(--primary);font-weight:600}
+@media (max-width:900px){.install{grid-template-columns:1fr}}
 /* toast & loading */
 .toast{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--toast-bg);color:var(--toast-fg);padding:12px 20px 12px 12px;border-radius:var(--r-l);display:flex;gap:12px;align-items:center;box-shadow:var(--shadow-up);backdrop-filter:blur(16px);transform:translateX(calc(100% + 40px));transition:transform .4s var(--ease);pointer-events:none;max-width:calc(100% - 32px)}
 .toast.on{transform:none}
