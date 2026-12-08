@@ -19,7 +19,8 @@ window.TRM_STORE=(function(){
     try{const raw=localStorage.getItem(KEY); if(raw){const d=JSON.parse(raw); if(d&&d.version===2) return d;}}catch(e){}
     return null;
   }
-  function save(){try{localStorage.setItem(KEY,JSON.stringify(D));}catch(e){} }
+  const saveHooks=new Set();
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(D));}catch(e){} saveHooks.forEach(f=>{try{f();}catch(e){}});}
   function emit(kind){reindex(); listeners.forEach(f=>{try{f(kind);}catch(e){console.error(e);}});}
 
   /* ---------- example data (clearly flagged as demo) ---------- */
@@ -104,6 +105,10 @@ window.TRM_STORE=(function(){
   reindex();
 
   const api={
+    onSave(f){saveHooks.add(f);return ()=>saveHooks.delete(f);},
+    snapshot(){return D;},
+    /* replace everything (cloud pull) without triggering a push back */
+    replaceAll(d){D=Object.assign(empty(),d);try{localStorage.setItem(KEY,JSON.stringify(D));}catch(e){} emit('reset');},
     get data(){return D;},
     get demo(){return D.demo;},
     on(f){listeners.add(f);return ()=>listeners.delete(f);},

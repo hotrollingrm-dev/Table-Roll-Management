@@ -1,0 +1,17 @@
+{
+  "name": "Table Roll Management",
+  "short_name": "Table Roll",
+  "description": "Table roll inspection, planning and reports for the Roughing Mill",
+  "start_url": "./#layout",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#E9EDF4",
+  "theme_color": "#E9EDF4",
+  "lang": "th",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

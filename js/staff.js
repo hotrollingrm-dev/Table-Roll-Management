@@ -8,7 +8,8 @@ window.TRM_STAFF=(function(){
   const listeners=new Set();
   let S=load();
   function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&Array.isArray(d.people))return d;}catch(e){}return {people:[]};}
-  function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){} listeners.forEach(f=>{try{f();}catch(e){}});}
+  const saveHooks=new Set();
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){} saveHooks.forEach(f=>{try{f();}catch(e){}}); listeners.forEach(f=>{try{f();}catch(e){}});}
   const split=full=>{const t=String(full||'').trim().replace(TITLE,'').trim().split(/\s+/);return {first:t[0]||'',last:t.slice(1).join(' ')};};
   /* first name only; when two people share a first name, add the surname's first letter: สมชาย ก. */
   function displayName(code){
@@ -34,6 +35,8 @@ window.TRM_STAFF=(function(){
   return {
     TEAMS,
     get people(){return S.people.slice();},
+    onSave(f){saveHooks.add(f);},
+    replaceAll(people){S={people:people||[]};try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){} listeners.forEach(f=>{try{f();}catch(e){}});},
     on(f){listeners.add(f);return ()=>listeners.delete(f);},
     find(code){return S.people.find(p=>p.code===String(code))||null;},
     displayName,

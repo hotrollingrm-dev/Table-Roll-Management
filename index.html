@@ -1,6 +1,13 @@
 <title>Table Roll Management</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#E9EDF4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Table Roll">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/favicon-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai+Looped:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
 <style>
@@ -682,6 +689,7 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
 .rpsign .rpline{width:100%;height:40px;border-bottom:1px solid var(--ink3)}
 .rpsign b{font-size:13px;color:var(--ink)}
 .rpf{display:flex;justify-content:space-between;gap:16px;margin:0 32px;padding-top:10px;border-top:1px solid var(--rule);font-size:11px;color:var(--ink3)}
+.brandlogo.appicon{width:40px;height:40px;border-radius:11px}
 .brandlogo{height:36px;width:auto;max-width:120px;object-fit:contain;display:block}
 .logobox{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .logoprev{width:220px;height:96px;border-radius:var(--r-m);background:#fff;border:2px dashed var(--line);display:grid;place-items:center;padding:12px}
@@ -703,6 +711,24 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
 /* (5) toasts sit above bottom action bars; long pages leave room for them */
 body:has(.page.on .qfoot) .toast{bottom:calc(96px + env(safe-area-inset-bottom,0px))}
 .page.solid .pagewrap{padding-bottom:120px}
+/* ---------- cloud status + access gate ---------- */
+.cloudchip{display:flex;align-items:center;gap:8px;height:48px;padding:0 14px 0 12px;border:0;border-radius:999px;background:var(--surface-2);white-space:nowrap;flex:none}
+.cloudchip i{width:10px;height:10px;border-radius:50%;background:var(--stop);box-shadow:0 0 0 4px color-mix(in srgb,var(--stop) 18%,transparent)}
+.cloudchip[data-s="synced"] i{background:var(--run);box-shadow:0 0 0 4px var(--run-soft)}
+.cloudchip[data-s="saving"] i{background:var(--primary)}
+.cloudchip[data-s="error"] i{background:var(--leak);box-shadow:0 0 0 4px var(--leak-soft)}
+.cloudchip .th{font-size:13.5px;font-weight:600}
+.cloudchip .en{font-size:11.5px}
+@media (max-width:1280px){.cloudchip .bi{display:none}.cloudchip{padding:0 14px}}
+.gate{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:16px}
+.gatebox{width:min(400px,100%);border-radius:var(--r-xl);padding:28px;display:flex;flex-direction:column;gap:12px}
+.gh2{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.gh2 img{height:40px;width:auto;max-width:120px}
+.gh2 b{display:block;font-size:18px}
+.gh2 span{font-size:13px;color:var(--fg-2)}
+.gatebox label{font-weight:600;font-size:15px}
+.gatebox input{height:60px;border-radius:var(--r-s);border:2px solid var(--line);background:var(--surface);padding:0 16px;font-family:var(--mono);font-size:24px;letter-spacing:4px;outline:none}
+.gatebox input:focus{border-color:var(--primary)}
 /* toast & loading */
 .toast{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--toast-bg);color:var(--toast-fg);padding:12px 20px 12px 12px;border-radius:var(--r-l);display:flex;gap:12px;align-items:center;box-shadow:var(--shadow-up);backdrop-filter:blur(16px);transform:translateX(calc(100% + 40px));transition:transform .4s var(--ease);pointer-events:none;max-width:calc(100% - 32px)}
 .toast.on{transform:none}
@@ -834,4 +860,7 @@ body:has(.page.on .qfoot) .toast{bottom:calc(96px + env(safe-area-inset-bottom,0
 <script src="js/scene.js"></script>
 <script src="js/app.js"></script>
 <script src="js/entry-report.js"></script>
+<script src="js/config.js"></script>
+<script src="js/cloud.js"></script>
+<script>if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname)){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}</script>
 <datalist id="makerList"><option value="Original"></option></datalist>

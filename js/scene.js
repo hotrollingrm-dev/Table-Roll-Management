@@ -45,6 +45,7 @@ window.TRM_SCENE=(function(){
 
   /* brushed finish: fine rings around the circumference (lathe UV v runs along the roll) */
   const texCache={};
+  const TOUCH_LOW=matchMedia("(pointer: coarse)").matches||navigator.maxTouchPoints>1;
   function brushedTex(rough){
     const k=rough?'r':'c'; if(texCache[k]) return texCache[k];
     const c=document.createElement('canvas'); c.width=8; c.height=512; const g=c.getContext('2d');
@@ -79,7 +80,7 @@ window.TRM_SCENE=(function(){
     return merge([
       [B(w,0.06,0.2),M4(0,-R-0.06,0)],
       [B(R*1.6,R*0.9,0.18),M4(0,-R*0.55,0)],
-      [C(R,0.2,24),M4(0,0,0,Math.PI/2)],
+      [C(R,0.2,16),M4(0,0,0,Math.PI/2)],
       [C(R*0.62,0.24,20),M4(0,0,0,Math.PI/2)],
       [B(R*1.3,0.04,0.2),M4(0,R*0.2,0)],
       ...[-1,1].flatMap(s=>[[C(0.018,0.05,8),M4(s*w*0.4,-R-0.01,0.05)],[C(0.018,0.05,8),M4(s*w*0.4,-R-0.01,-0.05)]])
@@ -87,11 +88,11 @@ window.TRM_SCENE=(function(){
   }
   /* geared motor: finned motor, gearbox, coupling guard (unit: output shaft axis along +z) */
   function motorGeo(mr,ml){
-    const fins=[]; for(let i=0;i<10;i++){const a=i/10*Math.PI*2;fins.push([B(0.012,mr*0.22,ml*0.72),M4(Math.cos(a)*mr*1.02,Math.sin(a)*mr*1.02,ml*0.55,0,0,a+Math.PI/2)]);}
+    const fins=[]; for(let i=0;i<6;i++){const a=i/6*Math.PI*2;fins.push([B(0.012,mr*0.22,ml*0.72),M4(Math.cos(a)*mr*1.02,Math.sin(a)*mr*1.02,ml*0.55,0,0,a+Math.PI/2)]);}
     return merge([
       [B(mr*2.1,mr*2.0,mr*1.5),M4(0,-mr*0.15,mr*0.75)],
-      [C(mr,ml,24),M4(0,0,mr*1.5+ml/2,Math.PI/2)],
-      [C(mr*0.8,0.03,24),M4(0,0,mr*1.5+ml+0.015,Math.PI/2)],
+      [C(mr,ml,16),M4(0,0,mr*1.5+ml/2,Math.PI/2)],
+      [C(mr*0.8,0.03,16),M4(0,0,mr*1.5+ml+0.015,Math.PI/2)],
       ...fins.map(([g,m])=>[g,m.premultiply(M4(0,0,mr*1.5))]),
       [B(mr*0.7,mr*0.5,mr*0.7),M4(0,mr*1.15,mr*1.5+ml*0.3)],
       [C(0.05,0.28,14),M4(0,0,-0.14,Math.PI/2)],
@@ -101,13 +102,13 @@ window.TRM_SCENE=(function(){
 
   function ghost(g){g.traverse(o=>{if(o.isMesh){o.material=o.material===mats.housing?mats.ghostBlue:mats.ghostGrey;o.castShadow=false;o.receiveShadow=false;o.renderOrder=2;}});}
   function rollGeo(z){
-    const Ln=z.len, rE=z.dEnd/2, rM=z.dMid/2, n=20, ch=Math.min(0.025,rE*0.12);
+    const Ln=z.len, rE=z.dEnd/2, rM=z.dMid/2, n=10, ch=Math.min(0.025,rE*0.12);
     const rS=rE*0.62, rJ=z.rJ=rE*0.46, rT=rE*0.3;
     const half=[];                                     // from the body centre outwards, mirrored below
     for(let i=0;i<=n;i++){const t=i/n,y=t*Ln/2,k=Math.pow(t,1.6);half.push([rM+(rE-rM)*k*(t<.98?1:1),y]);}
     half.push([rE-ch,Ln/2+ch*0.4],[rS+0.012,Ln/2+0.012],[rS,Ln/2+0.02],[rS,Ln/2+0.07],[rJ+0.008,Ln/2+0.078],[rJ,Ln/2+0.085],[rJ,Ln/2+0.3],[rT+0.006,Ln/2+0.306],[rT,Ln/2+0.31],[rT,Ln/2+0.46],[rT-0.01,Ln/2+0.47],[0.001,Ln/2+0.47]);
     const pts=[...half.slice().reverse().map(([r,y])=>new THREE.Vector2(r,-y)),...half.slice(1).map(([r,y])=>new THREE.Vector2(r,y))];
-    const g=new THREE.LatheGeometry(pts,40);
+    const g=new THREE.LatheGeometry(pts,TOUCH_LOW?20:28);
     const uv=g.attributes.uv; for(let i=0;i<uv.count;i++) uv.setY(i,uv.getY(i)*24);  // fine brushing rings
     g.rotateX(Math.PI/2); return g;
   }
@@ -116,8 +117,10 @@ window.TRM_SCENE=(function(){
     Object.assign(H,handlers||{});
     stage=container;
     renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'}); renderer.setClearColor(0x000000,0);
-    renderer.setPixelRatio(Math.min(devicePixelRatio,2));
-    renderer.shadowMap.enabled=true; renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+    /* tablets: lower pixel ratio and shadow map to keep 60 fps */
+    const TOUCH=matchMedia('(pointer: coarse)').matches||navigator.maxTouchPoints>1;
+    renderer.setPixelRatio(Math.min(devicePixelRatio,TOUCH?1.5:2));
+    renderer.shadowMap.enabled=true; renderer.shadowMap.autoUpdate=false; /* the plant is static: render shadows once */ renderer.shadowMap.type=THREE.PCFSoftShadowMap;
     renderer.outputEncoding=THREE.sRGBEncoding;
     stage.appendChild(renderer.domElement);
     lr=new THREE.CSS2DRenderer(); lr.domElement.className='labels'; stage.appendChild(lr.domElement);
@@ -132,7 +135,7 @@ window.TRM_SCENE=(function(){
     scene.environment=studioEnv();
     scene.add(new THREE.HemisphereLight(0xffffff,0x8a96a6,.55));
     const sun=new THREE.DirectionalLight(0xffffff,.9); sun.position.set(-30,60,40); sun.castShadow=true;
-    sun.shadow.mapSize.set(4096,1024); Object.assign(sun.shadow.camera,{left:-100,right:100,top:20,bottom:-20,near:1,far:200}); scene.add(sun,sun.target);
+    sun.shadow.mapSize.set(TOUCH?2048:4096,TOUCH?512:1024); Object.assign(sun.shadow.camera,{left:-100,right:100,top:20,bottom:-20,near:1,far:200}); scene.add(sun,sun.target);
     const fill=new THREE.DirectionalLight(0xffffff,.25); fill.position.set(40,20,-30); scene.add(fill);
     themeMats();
     groups.motors=new THREE.Group(); groups.frames=new THREE.Group(); scene.add(groups.motors,groups.frames);
@@ -264,7 +267,7 @@ window.TRM_SCENE=(function(){
     renderer.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down.x,e.clientY-down.y)>6)return;const r=pick(e);if(H.onPick)H.onPick(r,e);});
 
     new ResizeObserver(resize).observe(stage); resize();
-    cam.position.copy(heroPos()); ctl.target.copy(heroTarget()); ctl.update();
+    cam.position.copy(heroPos()); ctl.target.copy(heroTarget()); ctl.update(); renderer.shadowMap.needsUpdate=true;
     requestAnimationFrame(loop);
   }
   const lodMinor=[];
@@ -334,7 +337,7 @@ window.TRM_SCENE=(function(){
     renderer.render(scene,cam); lr.render(scene,cam);
   }
 
-  return {init,project,select,setHover,setColorSource,refreshColors,focusRoll,focusZone,fitAll,reset,zoom,setSheetOffset,themeMats,
+  return {info(){const i=renderer.info;return {calls:i.render.calls,tris:i.render.triangles,geos:i.memory.geometries,tex:i.memory.textures};},init,project,select,setHover,setColorSource,refreshColors,focusRoll,focusZone,fitAll,reset,zoom,setSheetOffset,themeMats,
     setLabels(v){labelsOn=v;stage.classList.toggle('labels-off',!v);needs=true;},
     setMotors(v){groups.motors.visible=v;needs=true;},
     pause(){running=false;}, resume(){running=true;needs=true;resize();},

@@ -614,8 +614,8 @@ function pConfig(){
 pConfig.wire=el=>{
   const lf=$('#logoFile',el), le=$('#logoErr',el);
   lf.onchange=()=>{const f=lf.files[0];if(!f)return;if(f.size>300*1024){le.hidden=false;le.textContent='ไฟล์ใหญ่เกิน 300 KB ลองย่อขนาดภาพก่อน';return;}
-    const rd=new FileReader();rd.onload=()=>{try{localStorage.setItem('trm.logo',rd.result);}catch(e){le.hidden=false;le.textContent='บันทึกโลโก้ไม่ได้ พื้นที่เก็บในเบราว์เซอร์เต็ม';return;}renderBrand();renderPage('config');toast('บันทึกโลโก้แล้ว','ใช้บนหัวรายงานและเมนู','ok');};rd.readAsDataURL(f);};
-  $('#logoDel',el).onclick=()=>{try{localStorage.removeItem('trm.logo');}catch(e){}renderBrand();renderPage('config');};
+    const rd=new FileReader();rd.onload=()=>{try{localStorage.setItem('trm.logo',rd.result);window.TRM_CLOUD&&TRM_CLOUD.logoChanged();}catch(e){le.hidden=false;le.textContent='บันทึกโลโก้ไม่ได้ พื้นที่เก็บในเบราว์เซอร์เต็ม';return;}renderBrand();renderPage('config');toast('บันทึกโลโก้แล้ว','ใช้บนหัวรายงานและเมนู','ok');};rd.readAsDataURL(f);};
+  $('#logoDel',el).onclick=()=>{try{localStorage.removeItem('trm.logo');}catch(e){}window.TRM_CLOUD&&TRM_CLOUD.logoChanged();renderBrand();renderPage('config');};
   const ta=$('#staffPaste',el), prev=$('#staffPrev',el);
   ta.oninput=()=>{const {people,bad}=SF.parse(ta.value);prev.innerHTML=people.length?`จะเพิ่ม ${people.length} คน: ${people.slice(0,6).map(p=>esc(p.code)+' '+esc(p.name.replace(/^(นาย|นางสาว|นาง)\s*/,'').split(/\s+/)[0])).join(', ')}${people.length>6?' …':''}${bad.length?` · อ่านไม่ได้บรรทัด ${bad.join(', ')}`:''}`:'วางรายชื่อแล้วจะเห็นตัวอย่างก่อนบันทึก';};
   $('#staffForm',el).onsubmit=e=>{e.preventDefault();const {people,bad}=SF.parse(ta.value);const er=$('#staffErr',el);
@@ -631,7 +631,7 @@ pConfig.wire=el=>{
 
 /* ---------------- boot ---------------- */
 $('#demoBadge').hidden=!ST.demo;
-function renderBrand(){let l='';try{l=localStorage.getItem('trm.logo')||'';}catch(e){}$('#brandTile').innerHTML=l?`<img class="brandlogo" src="${l}" alt="UACJ">`:tile('roll',40);}
+function renderBrand(){let l='';try{l=localStorage.getItem('trm.logo')||'';}catch(e){}$('#brandTile').innerHTML=l?`<img class="brandlogo" src="${l}" alt="UACJ">`:'<img class="brandlogo appicon" src="icons/icon-192.png" alt="">';}
 renderBrand();
 renderLegend();
 let start='layout'; if(!location.hash){try{const p=localStorage.getItem('trm.page');if(PAGES.includes(p))start=p;}catch(e){} history.replaceState(null,'','#'+start);}
@@ -660,6 +660,6 @@ document.addEventListener('pointerdown',e=>{const p=$('#opPop');if(!p.hidden&&!e
 SF.on(()=>{renderOp();if(ui.page==='layout'&&ui.tab==='detail')renderActionForm();else if(ui.page!=='layout')renderPage(ui.page);});
 renderOp();
 window.__trm={ui,selectRoll,ROLLS};
-window.__trmx={$,$$,esc,ST,SF,CRIT,ZONES,ROLLS,LV,LVTH,sevBadge,fmtDate,fmtPlan,fmtMonth,TH_M,who,toast,sizeOf,rollSvg,tile,pageShell,normId,ui,renderPage,
+window.__trmx={renderBrand,$,$$,esc,ST,SF,CRIT,ZONES,ROLLS,LV,LVTH,sevBadge,fmtDate,fmtPlan,fmtMonth,TH_M,who,toast,sizeOf,rollSvg,tile,pageShell,normId,ui,renderPage,
   registerPage(name,fn){EXTRA[name]=fn;if(ui.page===name)renderPage(name);}};
 })();
