@@ -581,6 +581,15 @@ button,.btn,.fbtn,.status,.tagp,.sev,.lbl,.seg button,.tabs button,.navlinks a,.
 .szn{text-align:right;font-size:16px;font-weight:700}
 .szn small{font-family:var(--font);font-size:12px;font-weight:400;color:var(--fg-3);margin-left:3px}
 @media (max-width:760px){.szrow{grid-template-columns:12px minmax(0,1fr) auto}.sztype,.szn{display:none}}
+/* roll side view in the spec card */
+.rsvg{display:block;width:100%;height:auto;margin:2px 0 10px;--rs-hi:#F4F6F9;--rs-mid:#B9C1CB;--rs-lo:#7F8996;overflow:visible}
+.rsvg .ol{stroke:var(--fg-3);stroke-width:.6}
+.rsvg .cl{stroke:var(--fg-3);stroke-width:.5;stroke-dasharray:6 2 1 2;opacity:.7}
+.rsvg .dl{stroke:var(--fg-2);stroke-width:.8;fill:none}
+.rsvg .el{stroke:var(--fg-3);stroke-width:.5}
+.rsvg .dt{fill:var(--fg-2);font-family:var(--mono);font-size:9.5px;font-weight:600}
+.rsvg .tb{fill:var(--glass-strong)}
+.rsvg .sh{fill:var(--fg);opacity:.06}
 /* toast & loading */
 .toast{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--toast-bg);color:var(--toast-fg);padding:12px 20px 12px 12px;border-radius:var(--r-l);display:flex;gap:12px;align-items:center;box-shadow:var(--shadow-up);backdrop-filter:blur(16px);transform:translateX(calc(100% + 40px));transition:transform .4s var(--ease);pointer-events:none;max-width:calc(100% - 32px)}
 .toast.on{transform:none}

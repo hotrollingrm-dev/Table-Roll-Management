@@ -87,6 +87,35 @@ function ensureScene(){
   $('#loading').classList.add('done');
   applySheet();
 }
+/* side view of the roll, drawn to scale from the GA spec (same profile as the 3D model), with dimension lines */
+let rsvgId=0;
+function rollSvg(z){
+  const L=z.len, rE=z.dEnd/2, rM=z.dMid/2, rS=rE*.62, rJ=rE*.46, rT=rE*.3, ch=Math.min(.025,rE*.12);
+  const half=L/2+.47, W=280, padX=10, s=(W-2*padX)/(2*half), cx=W/2, cy=40, X=m=>cx+m*s, Y=r=>r*s;
+  // outline from the left tip to the right tip along the top edge
+  const pts=[];
+  const seg=(sign)=>{ // one side, from centre outwards (sign=+1 right, -1 left)
+    const a=[]; for(let i=0;i<=20;i++){const t=i/20;a.push([t*L/2,rM+(rE-rM)*Math.pow(t,1.6)]);}
+    a.push([L/2+ch*.4,rE-ch],[L/2+.012,rS+.012],[L/2+.02,rS],[L/2+.07,rS],[L/2+.078,rJ+.008],[L/2+.085,rJ],[L/2+.3,rJ],[L/2+.306,rT+.006],[L/2+.31,rT],[L/2+.46,rT],[L/2+.47,rT-.01]);
+    return a.map(([x,r])=>[sign*x,r]);
+  };
+  const right=seg(1), left=seg(-1).reverse();
+  const top=[...left,...right.slice(1)];
+  const d='M'+top.map(([x,r])=>`${X(x).toFixed(1)},${(cy-Y(r)).toFixed(1)}`).join('L')+'L'+top.slice().reverse().map(([x,r])=>`${X(x).toFixed(1)},${(cy+Y(r)).toFixed(1)}`).join('L')+'Z';
+  const id='rg'+(++rsvgId), x0=X(-L/2), x1=X(L/2), yb=cy+Y(rE)+12, yt=cy-Y(rE)-8;
+  const mm=v=>Math.round(v*1000);
+  const vdim=(x,r,label,anchor)=>`<line x1="${x}" y1="${cy-Y(r)}" x2="${x}" y2="${cy+Y(r)}" class="dl"/><path d="M${x-2.5},${cy-Y(r)+4}L${x},${cy-Y(r)}L${x+2.5},${cy-Y(r)+4}M${x-2.5},${cy+Y(r)-4}L${x},${cy+Y(r)}L${x+2.5},${cy+Y(r)-4}" class="dl"/><text x="${x}" y="${yt}" text-anchor="${anchor}" class="dt">Ø${label}</text>`;
+  return `<svg class="rsvg" viewBox="0 0 ${W} ${yb+16}" role="img" aria-label="ภาพลูกกลิ้ง Ø${mm(z.dEnd)} / ${mm(z.dMid)} × ${mm(L)} mm">
+    <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--rs-hi)"/><stop offset=".32" style="stop-color:var(--rs-mid)"/><stop offset=".55" style="stop-color:var(--rs-lo)"/><stop offset="1" style="stop-color:var(--rs-mid)"/></linearGradient></defs>
+    <ellipse cx="${cx}" cy="${cy+Y(rE)+5}" rx="${(x1-x0)/2+20}" ry="2.5" class="sh"/>
+    <path d="${d}" fill="url(#${id})" class="ol"/>
+    <line x1="${X(-half)-4}" y1="${cy}" x2="${X(half)+4}" y2="${cy}" class="cl"/>
+    ${vdim(x0+3,rE-ch,mm(z.dEnd),'start')}${vdim(cx,rM,mm(z.dMid),'middle')}
+    <line x1="${x0}" y1="${cy+Y(rE)+2}" x2="${x0}" y2="${yb+3}" class="el"/><line x1="${x1}" y1="${cy+Y(rE)+2}" x2="${x1}" y2="${yb+3}" class="el"/>
+    <line x1="${x0}" y1="${yb}" x2="${x1}" y2="${yb}" class="dl"/><path d="M${x0+4},${yb-2.5}L${x0},${yb}L${x0+4},${yb+2.5}M${x1-4},${yb-2.5}L${x1},${yb}L${x1-4},${yb+2.5}" class="dl"/>
+    <rect x="${cx-22}" y="${yb-6}" width="44" height="12" rx="3" class="tb"/><text x="${cx}" y="${yb+3.5}" text-anchor="middle" class="dt">${mm(L)}</text>
+  </svg>`;
+}
 /* quiet spec card for a tapped roll — the sheet and camera stay where they are */
 let miniRoll=null;
 function peekRoll(r,e){
@@ -94,8 +123,9 @@ function peekRoll(r,e){
   const z=r.z, v=ST.roll(r.id), c=sizeOf(z), cr=v.level?CRIT.levels[v.level]:null, kw=(z.motor.match(/([\d.]+)\s*kW/)||[])[1];
   const m=$('#mini');
   m.innerHTML=`<div class="mh"><b class="mono">${esc(r.id)}</b><span class="mono sevname">${esc(v.code)}</span><span class="sp"></span>${sevBadge(v.level)}<button class="mx" data-mclose aria-label="ปิด">${ic('x')}</button></div>
+    ${rollSvg(z)}
     <dl class="mspec"><dt>ขนาด</dt><dd class="mono">Ø${c.dEnd} / ${c.dMid} × ${c.len}<small> mm</small></dd>
-    <dt>หมวด</dt><dd><span class="szchip" style="--c:${c.color}">${esc(c.type)}</span> <span class="sevname">ใช้ร่วมโซน ${c.zones.map(q=>q.id).join(', ')}</span></dd>
+    <dt>หมวด</dt><dd><span class="szchip" style="--c:${c.color}">${esc(c.type)}</span> <span class="sevname">${c.zones.length>1?'ใช้ร่วมโซน '+c.zones.map(q=>q.id).join(', '):'เฉพาะโซน '+c.zones[0].id}</span></dd>
     <dt>โซน</dt><dd>${z.id} · ${esc(z.name)}</dd>
     <dt>มอเตอร์</dt><dd class="mono">${kw?kw+' kW':'—'}<small> · pitch ${esc(z.pitchTxt)}</small></dd>
     <dt>สภาพ</dt><dd>${cr?`${cr.verdict} · ${esc(cr.name)}`:'ยังไม่ตรวจ'}${v.plan?` <span class="sevname">· แผน ${fmtPlan(v.plan)}</span>`:''}</dd></dl>
