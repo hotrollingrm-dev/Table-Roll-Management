@@ -15,8 +15,8 @@ const fs = require('fs');
 
 const W = 404.3, H = 38.6;
 const CW = 386;   // the picture box overhangs the sheet's table by ~18 mm on the right; keep drawing inside the table edge
-const FONT = "'Noto Sans Thai Looped','Noto Sans Thai','Leelawadee UI',Tahoma,sans-serif";
-const XL_LATIN = 'Calibri', XL_THAI = 'Leelawadee UI';       // fonts every Windows PC has; the sheet itself uses Calibri
+const FONT = "Calibri,Carlito,'Leelawadee UI','Noto Sans Thai',Tahoma,sans-serif";   // same font as the rest of the sheet
+const XL_FONT = 'Calibri';   // one font for the whole sheet; Excel falls back for Thai glyphs exactly as it does in the cells
 const INK = '#1B2430', INK2 = '#4B5563', INK3 = '#8B95A3', RULE = '#C7CED8';
 // Zone colours follow the sheet's own colour code so the strip matches the table headers below it.
 const ZC = {
@@ -232,8 +232,8 @@ function xmlOf(sh) {
         by_ = sh.y - sh.size * 0.36 - th / 2;         // centre the box on the x-height, not the baseline
       }
       const runs = sh.runs.map(r => {
-        const sp = r.gap ? `<a:r><a:rPr lang="en-US" sz="${Math.round(r.size * 283.5)}"/><a:t xml:space="preserve"> </a:t></a:r>` : '';
-        return sp + `<a:r><a:rPr lang="th-TH" sz="${Math.round(r.size * 283.5)}" b="${r.w >= 600 ? 1 : 0}">${fill(r.fill)}<a:latin typeface="${XL_LATIN}"/><a:cs typeface="${XL_THAI}"/></a:rPr><a:t>${esc(r.t)}</a:t></a:r>`;
+        const sp = r.gap ? `<a:r><a:rPr lang="en-US" sz="${Math.round(r.size * 283.5)}"><a:latin typeface="${XL_FONT}"/></a:rPr><a:t xml:space="preserve"> </a:t></a:r>` : '';
+        return sp + `<a:r><a:rPr lang="th-TH" sz="${Math.round(r.size * 283.5)}" b="${r.w >= 600 ? 1 : 0}">${fill(r.fill)}<a:latin typeface="${XL_FONT}"/><a:ea typeface="${XL_FONT}"/><a:cs typeface="${XL_FONT}"/></a:rPr><a:t>${esc(r.t)}</a:t></a:r>`;
       }).join('');
       return `<xdr:sp macro="" textlink="">${nv(name, true)}<xdr:spPr>${xfrm(bx, by_, tw, th, rot)}<a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></xdr:spPr><xdr:txBody><a:bodyPr wrap="none" lIns="0" tIns="0" rIns="0" bIns="0" anchor="ctr"><a:noAutofit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn="${algn}"/>${runs}</a:p></xdr:txBody></xdr:sp>`;
     }
